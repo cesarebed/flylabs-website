@@ -2102,10 +2102,10 @@ export const landing = {
       today: ["Google", "Booking.com", "Tripadvisor", "Expedia", "Hotels.com", "Vrbo"],
       coming: { it: "In arrivo: Airbnb.", en: "Coming soon: Airbnb.", es: "Próximamente: Airbnb.", fr: "Bientôt : Airbnb." },
       disclaimer: {
-        it: "I marchi citati appartengono ai rispettivi titolari. Stellar Reviews è un servizio indipendente, non affiliato né approvato da queste piattaforme.",
-        en: "The trademarks mentioned belong to their respective owners. Stellar Reviews is an independent service, not affiliated with or endorsed by these platforms.",
-        es: "Las marcas citadas pertenecen a sus respectivos titulares. Stellar Reviews es un servicio independiente, no afiliado a estas plataformas ni aprobado por ellas.",
-        fr: "Les marques citées appartiennent à leurs titulaires respectifs. Stellar Reviews est un service indépendant, ni affilié à ces plateformes ni approuvé par elles.",
+        it: "Se colleghi il tuo account Google, le recensioni arrivano dalla sua interfaccia ufficiale. Negli altri casi Stellar legge le pagine pubbliche della tua struttura: è un servizio indipendente, non affiliato né autorizzato dalle piattaforme, e la lettura può interrompersi o essere sospesa. Tutti i marchi appartengono ai rispettivi titolari.",
+        en: "If you connect your Google account, reviews come through its official interface. In all other cases, Stellar reads your property's public pages: it is an independent service, not affiliated with or authorised by the platforms, and reading may stop or be suspended. All trademarks belong to their respective owners.",
+        es: "Si conectas tu cuenta de Google, las reseñas llegan a través de su interfaz oficial. En los demás casos, Stellar lee las páginas públicas de tu alojamiento: es un servicio independiente, no afiliado a las plataformas ni autorizado por ellas, y la lectura puede interrumpirse o suspenderse. Todas las marcas pertenecen a sus respectivos titulares.",
+        fr: "Si vous connectez votre compte Google, les avis arrivent par son interface officielle. Dans les autres cas, Stellar lit les pages publiques de votre établissement : c'est un service indépendant, ni affilié aux plateformes ni autorisé par elles, et la lecture peut s'interrompre ou être suspendue. Toutes les marques appartiennent à leurs titulaires respectifs.",
       },
     },
     how: {

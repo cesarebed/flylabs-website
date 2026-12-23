@@ -145,9 +145,8 @@ export default async function StellarReviewsPage({
               </li>
             ))}
           </ul>
-          <p className="mt-6 max-w-[90ch] text-[13px] leading-relaxed text-muted">
-            {platforms.coming[lang]} {platforms.disclaimer[lang]}
-          </p>
+          <p className="mt-6 max-w-[88ch] text-[15px] leading-relaxed text-ink/80">{platforms.disclaimer[lang]}</p>
+          <p className="mt-3 text-[13px] text-muted">{platforms.coming[lang]}</p>
         </div>
       </section>
 

@@ -67,7 +67,7 @@ Regole d'uso in fondo al file. Ultimo aggiornamento: 2026-12-23 (Federico - pagi
 
 ## Decisioni prese
 
-- **Pagina Stellar Reviews (2026-12-23)**: azione principale "Inizia gratis" (`/iscrizione`), seconda la demo; `/prova` non è linkata. Piattaforme in solo testo, senza loghi, da un unico elenco (`stellarReviews.platforms.today`), con nota di non affiliazione. Nessuna promessa di frequenza di lettura oltre a quella del piano gratuito. Limiti del Free e prezzo di partenza in chiaro, il resto sulla pagina prezzi dell'app. Il video dimostrativo esce dalla pagina, sostituito dall'esempio con tre stili; i file restano in `public/`.
+- **Pagina Stellar Reviews (2026-12-23)**: azione principale "Inizia gratis" (`/iscrizione`), seconda la demo; `/prova` non è linkata. Piattaforme in solo testo, senza loghi, da un unico elenco (`stellarReviews.platforms.today`), con nota su come avviene la lettura e di non affiliazione. Nessuna promessa di frequenza di lettura oltre a quella del piano gratuito. Limiti del Free e prezzo di partenza in chiaro, il resto sulla pagina prezzi dell'app. Il video dimostrativo esce dalla pagina, sostituito dall'esempio con tre stili; i file restano in `public/`.
 
 - **Marchio GPT Chatbot (2026-11-20)**: due fumetti e due occhi ridisegnati, con il blu di prodotto `#004080`. Icona dal kit condiviso sulla pagina prodotto, sulle schede e nelle icone di stack. Le immagini social seguono la lingua della pagina.
 
