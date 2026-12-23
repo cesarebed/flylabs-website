@@ -63,7 +63,7 @@ Regole d'uso in fondo al file. Ultimo aggiornamento: 2026-12-23 (Federico - pagi
 | 37 | Marchio Stellar Reviews, nuove immagini e video dimostrativo nelle quattro lingue | Federico (Codex) | [PR #103](https://github.com/cesarebed/flylabs-website/pull/103) | ✅ |
 | 38 | Revisione del marchio FlyLabs.ai su sito, condivisione e icone | Federico (Codex) | [PR #104](https://github.com/cesarebed/flylabs-website/pull/104) | ✅ |
 | 39 | Nuovo marchio GPT Chatbot su FlyLabs, con immagini social in IT/EN/ES/FR | Federico (Codex) | [PR #105](https://github.com/cesarebed/flylabs-website/pull/105) | ✅ |
-| 40 | Pagina Stellar Reviews per il lancio: esempio interattivo in apertura, limiti e prezzi in chiaro, clic verso l'app misurati, redirect degli indirizzi senza lingua | Federico (Claude) | `claude/project-thread-rebocs`, PR_LINK | 🔨 |
+| 40 | Pagina Stellar Reviews per il lancio: esempio interattivo in apertura, limiti e prezzi in chiaro, clic verso l'app misurati, redirect degli indirizzi senza lingua | Federico (Claude) | `claude/project-thread-rebocs`, [PR #106](https://github.com/cesarebed/flylabs-website/pull/106) | 🔨 |
 
 ## Decisioni prese
 
