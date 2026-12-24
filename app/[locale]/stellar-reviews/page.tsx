@@ -215,7 +215,7 @@ export default async function StellarReviewsPage({
               src={screens.queue.src[lang]}
               alt={screens.queue.alt[lang]}
               width={652}
-              height={892}
+              height={912}
               sizes="(min-width: 1024px) 460px, 400px"
               className="h-auto w-full"
             />

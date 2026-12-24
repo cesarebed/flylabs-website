@@ -2141,8 +2141,8 @@ export const landing = {
       ] satisfies { title: Localized; body: Localized }[],
     },
     // Schermate reali della demo pubblica (dati di esempio), una per lingua:
-    // l'interfaccia è nei pixel. `desktop` e `queue` sono ritagli di
-    // demo-desktop-<lingua>.webp, senza menu laterale. Una
+    // l'interfaccia è nei pixel. Rifatte il 2026-12-24
+    // sulla 0.63.0, senza menu laterale e con i loghi delle piattaforme nascosti. Una
     // piattaforma in arrivo non deve mai sembrare già disponibile negli scatti.
     screens: {
       desktop: {
@@ -2181,17 +2181,17 @@ export const landing = {
           fr: "/products/stellar-reviews/queue-fr.webp",
         },
         alt: {
-          it: "La coda «Da rivedere con cura»: cinque recensioni negative da Tripadvisor, Booking.com e Google, con voto, struttura e data.",
-          en: "The queue of reviews to check with care: five negative reviews from Tripadvisor, Booking.com and Google, with rating, property and date.",
-          es: "La cola de reseñas que revisar con cuidado: cinco reseñas negativas de Tripadvisor, Booking.com y Google, con nota, alojamiento y fecha.",
-          fr: "La file des avis à relire avec soin : cinq avis négatifs de Tripadvisor, Booking.com et Google, avec note, établissement et date.",
+          it: "La coda «Da rivedere con cura»: cinque recensioni negative, con voto, struttura e data.",
+          en: "The queue of reviews to check with care: five negative reviews, with rating, property and date.",
+          es: "La cola de reseñas que revisar con cuidado: cinco reseñas negativas, con nota, alojamiento y fecha.",
+          fr: "La file des avis à relire avec soin : cinq avis négatifs, avec note, établissement et date.",
         },
       },
       caption: {
-        it: "Schermata della demo pubblica, con dati di esempio.",
-        en: "Screenshot of the public demo, with sample data.",
-        es: "Captura de la demo pública, con datos de ejemplo.",
-        fr: "Capture de la démo publique, avec des données d'exemple.",
+        it: "Schermata della demo pubblica, con dati di esempio e senza i loghi delle piattaforme.",
+        en: "Screenshot of the public demo, with sample data and without the platform logos.",
+        es: "Captura de la demo pública, con datos de ejemplo y sin los logotipos de las plataformas.",
+        fr: "Capture de la démo publique, avec des données d'exemple et sans les logos des plateformes.",
       },
     },
     negative: {
