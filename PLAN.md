@@ -1,7 +1,7 @@
 # PLAN.md — Roadmap e task in corso
 
 Documento vivo per coordinare il lavoro tra **Cesare** e **Federico** (e i rispettivi agenti).
-Regole d'uso in fondo al file. Ultimo aggiornamento: 2026-10-15 (Federico - pagina prodotto GPT Chatbot).
+Regole d'uso in fondo al file. Ultimo aggiornamento: 2026-12-23 (Federico - pagina Stellar Reviews per il lancio).
 
 ---
 
@@ -63,8 +63,11 @@ Regole d'uso in fondo al file. Ultimo aggiornamento: 2026-10-15 (Federico - pagi
 | 37 | Marchio Stellar Reviews, nuove immagini e video dimostrativo nelle quattro lingue | Federico (Codex) | [PR #103](https://github.com/cesarebed/flylabs-website/pull/103) | ✅ |
 | 38 | Revisione del marchio FlyLabs.ai su sito, condivisione e icone | Federico (Codex) | [PR #104](https://github.com/cesarebed/flylabs-website/pull/104) | ✅ |
 | 39 | Nuovo marchio GPT Chatbot su FlyLabs, con immagini social in IT/EN/ES/FR | Federico (Codex) | [PR #105](https://github.com/cesarebed/flylabs-website/pull/105) | ✅ |
+| 40 | Pagina Stellar Reviews per il lancio: esempio interattivo in apertura, limiti e prezzi in chiaro, clic verso l'app misurati, redirect degli indirizzi senza lingua | Federico (Claude) | `claude/project-thread-rebocs`, [PR #106](https://github.com/cesarebed/flylabs-website/pull/106) | 🔨 |
 
 ## Decisioni prese
+
+- **Pagina Stellar Reviews (2026-12-23)**: azione principale "Inizia gratis" (`/iscrizione`), seconda la demo; `/prova` non è linkata. Piattaforme in solo testo, senza loghi, da un unico elenco (`stellarReviews.platforms.today`), con nota su come avviene la lettura e di non affiliazione. Nessuna promessa di frequenza di lettura oltre a quella del piano gratuito. Limiti del Free e prezzo di partenza in chiaro, il resto sulla pagina prezzi dell'app. Il video dimostrativo esce dalla pagina, sostituito dall'esempio con tre stili; i file restano in `public/`.
 
 - **Marchio GPT Chatbot (2026-11-20)**: due fumetti e due occhi ridisegnati, con il blu di prodotto `#004080`. Icona dal kit condiviso sulla pagina prodotto, sulle schede e nelle icone di stack. Le immagini social seguono la lingua della pagina.
 

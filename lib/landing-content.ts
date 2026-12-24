@@ -1925,10 +1925,10 @@ export const landing = {
         lockup: "/products/stellar-reviews/logo-orizzontale.svg",
         name: "Stellar Reviews",
         tagline: {
-          it: "Bozze di risposta alle recensioni di Google, Tripadvisor, Booking, Expedia, Hotels.com e Vrbo, pronte ogni mattina.",
-          en: "Reply drafts for your Google, Tripadvisor, Booking, Expedia, Hotels.com and Vrbo reviews, ready every morning.",
-          es: "Borradores de respuesta para tus reseñas de Google, Tripadvisor, Booking, Expedia, Hotels.com y Vrbo, listos cada mañana.",
-          fr: "Des brouillons de réponse pour vos avis Google, Tripadvisor, Booking, Expedia, Hotels.com et Vrbo, prêts chaque matin.",
+          it: "Bozze di risposta alle recensioni della tua struttura, scritte con la tua voce. Tu le rileggi e le pubblichi.",
+          en: "Draft replies to your property's reviews, written in your voice. You read them and publish.",
+          es: "Borradores de respuesta a las reseñas de tu alojamiento, escritos con tu voz. Tú los revisas y los publicas.",
+          fr: "Des brouillons de réponse aux avis de votre établissement, écrits avec votre voix. Vous les relisez et les publiez.",
         },
         sector: { it: "Ricettivo e retail", en: "Hospitality and retail", es: "Hostelería y retail", fr: "Hôtellerie et commerce" },
         href: "/stellar-reviews",
@@ -1962,163 +1962,195 @@ export const landing = {
     back: { it: "← Torna alla home", en: "← Back home", es: "← Volver al inicio", fr: "← Retour à l'accueil" },
   },
 
+  // Landing di prodotto (riscritta il 2026-12-23 prima del lancio). I fatti
+  // vengono solo dall'app: stellar.flylabs.ai/prezzi, note legali e
+  // docs/voce-e-glossario.md del repo dell'app. Due regole: niente "ogni
+  // mattina" senza dire che il piano Free legge ogni 7 giorni, niente "i dati
+  // restano in Europa" (AI ed email passano anche da fornitori negli USA).
   stellarReviews: {
     meta: {
       it: {
-        title: "Stellar Reviews: gestione delle recensioni con l'AI | flylabs.ai",
+        title: "Rispondere alle recensioni hotel con l'AI | Stellar Reviews",
         description:
-          "Stellar Reviews raccoglie le recensioni di Google, Tripadvisor, Booking, Expedia, Hotels.com e Vrbo e prepara con l'AI bozze di risposta nel tuo stile. Tu le rivedi e le pubblichi. Da 24 € al mese, con piano gratuito.",
+          "Bozze di risposta alle recensioni di hotel, B&B e case vacanza, scritte con la voce della tua struttura. Tu rileggi e pubblichi. Piano gratuito.",
       },
       en: {
-        title: "Stellar Reviews: AI-powered review management | flylabs.ai",
+        title: "Reply to hotel reviews with AI | Stellar Reviews",
         description:
-          "Stellar Reviews gathers your Google, Tripadvisor, Booking, Expedia, Hotels.com and Vrbo reviews and uses AI to draft replies in your style. You review them and publish. From €24 a month, with a free plan.",
+          "Draft replies to reviews for hotels, B&Bs and holiday homes, written in your property's voice. You read them and publish. Free plan available.",
       },
       es: {
-        title: "Stellar Reviews: gestión de reseñas con IA | flylabs.ai",
+        title: "Responder reseñas de hotel con IA | Stellar Reviews",
         description:
-          "Stellar Reviews reúne tus reseñas de Google, Tripadvisor, Booking, Expedia, Hotels.com y Vrbo y prepara con IA borradores de respuesta con tu estilo. Tú los revisas y los publicas. Desde 24 € al mes, con plan gratuito.",
+          "Borradores de respuesta a las reseñas de hoteles, B&B y casas de vacaciones, con la voz de tu alojamiento. Tú los revisas y publicas. Plan gratuito.",
       },
       fr: {
-        title: "Stellar Reviews : la gestion des avis avec l'IA | flylabs.ai",
+        title: "Répondre aux avis d'hôtel avec l'IA | Stellar Reviews",
         description:
-          "Stellar Reviews rassemble vos avis Google, Tripadvisor, Booking, Expedia, Hotels.com et Vrbo et prépare avec l'IA des brouillons de réponse dans votre style. Vous les relisez et les publiez. À partir de 24 € par mois, avec une offre gratuite.",
+          "Des brouillons de réponse aux avis pour hôtels, chambres d'hôtes et locations, avec la voix de votre établissement. Vous relisez et publiez. Offre gratuite.",
       },
     },
     ogAlt: {
-      it: "Stellar Reviews: bozze di risposta, pronte ogni mattina",
-      en: "Stellar Reviews: draft replies, ready every morning",
-      es: "Stellar Reviews: respuestas en borrador, listas cada mañana",
-      fr: "Stellar Reviews : des brouillons de réponse chaque matin",
+      it: "Stellar Reviews: le risposte alle recensioni, già scritte con la tua voce",
+      en: "Stellar Reviews: your review replies, already written in your voice",
+      es: "Stellar Reviews: las respuestas a tus reseñas, ya escritas con tu voz",
+      fr: "Stellar Reviews : les réponses à vos avis, déjà écrites avec votre voix",
     },
     title: { it: "Stellar Reviews", en: "Stellar Reviews", es: "Stellar Reviews", fr: "Stellar Reviews" },
     logo: "/products/stellar-reviews/logo.svg",
-    tagline: {
-      it: "Bozze di risposta alle recensioni, pronte ogni mattina nel tuo tono. Tu le rivedi e le pubblichi.",
-      en: "Draft replies to reviews, ready every morning in your voice. You review and publish.",
-      es: "Borradores de respuesta a reseñas, listos cada mañana con tu tono. Tú los revisas y los publicas.",
-      fr: "Des brouillons de réponse aux avis, prêts chaque matin dans votre ton. Vous les relisez et les publiez.",
-    },
-    taglineHighlight: {
-      it: "pronte ogni mattina",
-      en: "ready every morning",
-      es: "listos cada mañana",
-      fr: "prêts chaque matin",
-    },
-    video: {
-      title: {
-        it: "Stellar Reviews in azione",
-        en: "Stellar Reviews in action",
-        es: "Stellar Reviews en acción",
-        fr: "Stellar Reviews en action",
+    hero: {
+      // Il titolo è la promessa, non il nome: chi arriva da Google non lo
+      // conosce. `mark` è la parte evidenziata in giallo.
+      before: { it: "Le risposte alle recensioni del tuo hotel, ", en: "Your hotel's review replies, ", es: "Las respuestas a las reseñas de tu hotel, ", fr: "Les réponses aux avis de votre hôtel, " },
+      mark: { it: "già scritte", en: "already written", es: "ya escritas", fr: "déjà écrites" },
+      after: { it: " con la tua voce", en: " in your voice", es: " con tu voz", fr: " avec votre voix" },
+      intro: {
+        it: "Per hotel, B&B, campeggi e case vacanza. Prepariamo la bozza, tu la rileggi, la correggi se serve e la pubblichi.",
+        en: "For hotels, B&Bs, campsites and holiday homes. We prepare the draft, you read it, fix it if needed and publish it.",
+        es: "Para hoteles, B&B, campings y casas de vacaciones. Preparamos el borrador, tú lo lees, lo corriges si hace falta y lo publicas.",
+        fr: "Pour les hôtels, chambres d'hôtes, campings et locations de vacances. Nous préparons le brouillon, vous le relisez, le corrigez si besoin et le publiez.",
       },
-      transcript: {
-        it: "Stellar Reviews riunisce le recensioni delle piattaforme collegate in un’unica coda. Ogni mattina trovi le bozze nel tono della tua attività. Nell’esempio si legge la recensione e si confronta con la risposta proposta dall’AI. Puoi chiedere una modifica, copiare la risposta e pubblicarla sulla piattaforma. Puoi fare la stessa cosa anche da telefono.",
-        en: "Stellar Reviews brings reviews from your connected platforms into one queue. Each morning, you find drafts in your business’s voice. In the example, you read the review and compare it with the AI draft. You can request a change, copy the reply and publish it on the platform. You can do the same on your phone.",
-        es: "Stellar Reviews reúne en una sola cola las reseñas de las plataformas conectadas. Cada mañana encuentras borradores con el tono de tu negocio. En el ejemplo, lees la reseña y la comparas con el borrador de la IA. Puedes pedir un cambio, copiar la respuesta y publicarla en la plataforma. También puedes hacerlo desde el móvil.",
-        fr: "Stellar Reviews rassemble les avis de vos plateformes connectées au même endroit. Chaque matin, vous retrouvez des brouillons dans le ton de votre établissement. L’exemple montre comment comparer un avis avec la réponse proposée par l’IA. Vous pouvez demander une modification, copier la réponse et la publier sur la plateforme, y compris depuis votre téléphone.",
+      note: {
+        it: "14 giorni con le funzioni Premium e 10 bozze, senza carta. Poi puoi restare gratis sul piano Free.",
+        en: "14 days with the Premium features and 10 drafts, no card needed. Then you can stay on the Free plan.",
+        es: "14 días con las funciones Premium y 10 borradores, sin tarjeta. Después puedes seguir gratis en el plan Free.",
+        fr: "14 jours avec les fonctions Premium et 10 brouillons, sans carte. Ensuite, vous pouvez rester gratuitement sur l'offre Free.",
       },
     },
-    // Una sola fonte per i prezzi: qui solo il "da", il resto sulla pagina
-    // prezzi dell'app (verificata il 2026-10-10).
-    priceNote: {
-      it: "Web app online su stellar.flylabs.ai. Da 24 € al mese (IVA inclusa), con piano gratuito.",
-      en: "Web app live at stellar.flylabs.ai. From €24 a month (VAT included), with a free plan.",
-      es: "Web app disponible en stellar.flylabs.ai. Desde 24 € al mes (IVA incluido), con plan gratuito.",
-      fr: "Application web disponible sur stellar.flylabs.ai. À partir de 24 € TTC par mois, avec une offre gratuite.",
-    },
-    // Link all'app. L'iscrizione è libera (dal 2026-10-13): "Inizia gratis"
-    // porta alla pagina d'iscrizione ed è l'azione principale, la demo resta
-    // come seconda strada per chi vuole guardare senza account.
-    app: {
-      signup: {
-        label: { it: "Inizia gratis", en: "Start for free", es: "Empieza gratis", fr: "Commencer gratuitement" },
-        href: "https://stellar.flylabs.ai/iscrizione",
+    // Pannello dell'hero (components/landing/stellar-voice-panel.tsx): la
+    // stessa recensione con tre stili. Testi scritti a mano, dati di esempio:
+    // la recensione è quella della demo pubblica, i nomi degli stili quelli
+    // dell'app. Le bozze non promettono mai rimborsi o sconti, come nell'app.
+    voicePanel: {
+      caption: {
+        it: "Esempio con dati dimostrativi. Tocca uno stile e guarda come cambia la risposta.",
+        en: "Example with sample data. Tap a style and watch the reply change.",
+        es: "Ejemplo con datos de muestra. Toca un estilo y mira cómo cambia la respuesta.",
+        fr: "Exemple avec des données fictives. Touchez un style et regardez la réponse changer.",
       },
-      demo: {
-        label: { it: "Prova la demo", en: "Try the demo", es: "Prueba la demo", fr: "Essayer la démo" },
-        href: "https://stellar.flylabs.ai/demo",
+      review: {
+        author: "Marco B.",
+        stars: { it: "1 stella su 5", en: "1 star out of 5", es: "1 estrella de 5", fr: "1 étoile sur 5" },
+        text: {
+          it: "Arrivati dopo un viaggio lungo, nessuno ad accoglierci: abbiamo aspettato quasi un'ora fuori al telefono.",
+          en: "We arrived after a long journey and no one was there to meet us: we waited outside on the phone for almost an hour.",
+          es: "Llegamos tras un viaje largo y no había nadie para recibirnos: esperamos fuera, al teléfono, casi una hora.",
+          fr: "Arrivés après un long voyage, personne pour nous accueillir : nous avons attendu dehors, au téléphone, près d'une heure.",
+        },
       },
-      pricing: {
-        label: { it: "Vedi i prezzi", en: "See pricing", es: "Ver precios", fr: "Voir les tarifs" },
-        href: "https://stellar.flylabs.ai/prezzi",
-      },
-      verify: {
-        label: { it: "stellar.flylabs.ai/verifica", en: "stellar.flylabs.ai/verifica", es: "stellar.flylabs.ai/verifica", fr: "stellar.flylabs.ai/verifica" },
-        href: "https://stellar.flylabs.ai/verifica",
-      },
-    },
-    // Piattaforme (decisione di Federico 2026-10-12; Expedia disponibile dal
-    // 2026-10-23, Hotels.com e Vrbo dalla 0.21.0 di Stellar). Oggi: le sei
-    // lette davvero. In arrivo: mai mostrate come disponibili (Codice del
-    // Consumo, artt. 21-22), sempre dietro "In arrivo", senza date. Loghi
-    // Simple Icons (CC0) nel colore ufficiale; Google usa la "G" ufficiale a
-    // quattro colori del set logos (Simple Icons la ha solo in tinta unita).
-    // Vrbo non è in Simple Icons: il segno è lo stesso dell'app Stellar
-    // (ComingLogo.tsx), ricalcato dalla favicon di vrbo.com, quadrato blu con
-    // la V scavata (evenodd). Solo accanto al nome: indicano con cosa lavora
-    // Stellar, non una partnership.
-    platforms: {
-      today: [
-        { name: "Google", icon: "logos:google-icon", color: "#4285F4" },
-        { name: "Booking.com", icon: "simple-icons:bookingdotcom", color: "#003A9A" },
-        { name: "Tripadvisor", icon: "simple-icons:tripadvisor", color: "#34E0A1" },
-        { name: "Expedia", icon: "simple-icons:expedia", color: "#191E3B" },
-        { name: "Hotels.com", icon: "simple-icons:hotelsdotcom", color: "#EF3346" },
+      styleLabel: { it: "Scegli lo stile della risposta", en: "Choose the reply style", es: "Elige el estilo de la respuesta", fr: "Choisissez le style de la réponse" },
+      draftLabel: { it: "Bozza scritta con AI", en: "Draft written with AI", es: "Borrador escrito con IA", fr: "Brouillon écrit avec l'IA" },
+      copy: { it: "Copia risposta", en: "Copy reply", es: "Copiar respuesta", fr: "Copier la réponse" },
+      copied: { it: "Risposta copiata", en: "Reply copied", es: "Respuesta copiada", fr: "Réponse copiée" },
+      copyNote: { it: "Poi la incolli tu sulla piattaforma.", en: "Then you paste it on the platform.", es: "Después la pegas tú en la plataforma.", fr: "Ensuite, vous la collez sur la plateforme." },
+      styles: [
         {
-          name: "Vrbo",
-          icon: {
-            body: '<path fill="currentColor" fill-rule="evenodd" d="M0 0h24v24H0ZM9.96 20.32C9.99 20.29 10 20.25 9.99 20.22C9.99 20.19 9.94 19.99 9.9 19.78C9.85 19.56 9.81 19.35 9.79 19.3C9.78 19.24 9.74 19.05 9.7 18.86C9.66 18.68 9.62 18.48 9.61 18.43C9.59 18.38 9.54 18.13 9.49 17.89C9.44 17.65 9.38 17.38 9.36 17.29C9.34 17.21 9.3 17.01 9.26 16.86C9.23 16.7 9.18 16.49 9.16 16.38C9.12 16.19 8.99 15.61 8.87 15.03C8.83 14.88 8.79 14.68 8.77 14.6C8.75 14.51 8.71 14.32 8.68 14.16C8.65 14.01 8.61 13.84 8.6 13.79C8.58 13.74 8.54 13.54 8.5 13.35C8.46 13.17 8.42 12.97 8.41 12.92C8.4 12.87 8.36 12.7 8.33 12.55C8.29 12.39 8.24 12.15 8.21 12.01C8.12 11.58 7.94 10.79 7.87 10.44C7.83 10.26 7.78 10.02 7.75 9.91C7.73 9.8 7.67 9.51 7.61 9.27C7.56 9.02 7.5 8.73 7.47 8.62C7.45 8.51 7.4 8.29 7.37 8.14C7.23 7.5 7.11 6.97 7.04 6.65C6.83 5.79 6.74 5.34 6.63 4.66C6.6 4.48 6.57 4.36 6.55 4.33C6.52 4.3 6.43 4.3 6.06 4.29C5.44 4.28 5.4 4.3 5.57 4.54C5.83 4.91 5.98 5.34 6.26 6.48C6.47 7.33 6.48 7.37 6.63 8.05C6.68 8.29 6.74 8.58 6.77 8.69C6.79 8.8 6.88 9.19 6.96 9.55C7.03 9.91 7.11 10.27 7.13 10.35C7.15 10.44 7.19 10.63 7.23 10.79C7.26 10.94 7.32 11.23 7.37 11.43C7.41 11.63 7.49 12.02 7.55 12.29C7.61 12.56 7.68 12.87 7.71 12.98C7.73 13.09 7.79 13.37 7.84 13.61C8.02 14.41 8.22 15.36 8.27 15.56C8.29 15.67 8.35 15.95 8.41 16.19C8.68 17.45 8.79 17.96 8.83 18.14C8.86 18.25 8.92 18.53 8.97 18.77C9.02 19.01 9.11 19.4 9.16 19.64C9.21 19.87 9.26 20.11 9.27 20.16C9.28 20.21 9.31 20.28 9.34 20.31C9.39 20.36 9.41 20.36 9.65 20.36C9.88 20.36 9.92 20.36 9.96 20.32ZM8.69 20.31C8.72 20.27 8.72 20.17 8.68 20.01C8.66 19.94 8.6 19.66 8.54 19.39C8.48 19.12 8.35 18.53 8.26 18.09C8.16 17.64 8.05 17.16 8.02 17.01C7.99 16.86 7.93 16.58 7.88 16.38C7.84 16.18 7.78 15.89 7.74 15.73C7.71 15.58 7.65 15.29 7.6 15.09C7.56 14.89 7.49 14.6 7.46 14.44C7.43 14.29 7.39 14.12 7.38 14.07C7.37 14.02 7.31 13.75 7.25 13.48C7.19 13.21 7.12 12.9 7.1 12.79C7.07 12.68 7.01 12.4 6.96 12.16C6.91 11.92 6.84 11.6 6.81 11.46C6.77 11.31 6.69 10.92 6.62 10.6C6.42 9.68 6.22 8.78 6.07 8.07C5.85 7.06 5.7 6.47 5.56 6.04C5.29 5.23 4.98 4.73 4.55 4.4L4.42 4.3L3.91 4.29C3.39 4.28 3.3 4.29 3.3 4.37C3.3 4.38 3.39 4.45 3.51 4.5C4.27 4.9 4.69 5.52 5.05 6.78C5.14 7.1 5.2 7.34 5.37 8.16C5.44 8.49 5.49 8.7 5.55 8.97C5.58 9.08 5.62 9.3 5.66 9.45C5.69 9.61 5.73 9.78 5.74 9.83C5.75 9.88 5.79 10.05 5.82 10.2C5.85 10.36 5.92 10.65 5.97 10.86C6.01 11.07 6.05 11.26 6.06 11.29C6.07 11.35 6.11 11.55 6.21 11.97C6.23 12.08 6.28 12.29 6.31 12.44C6.34 12.59 6.43 12.97 6.5 13.3C6.57 13.62 6.69 14.17 6.77 14.53C7.07 15.94 7.29 16.92 7.33 17.1C7.35 17.21 7.42 17.5 7.47 17.75C7.52 17.99 7.59 18.28 7.61 18.39C7.64 18.5 7.72 18.89 7.8 19.25C8 20.18 8.01 20.23 8.05 20.29C8.08 20.34 8.1 20.34 8.37 20.34C8.56 20.34 8.67 20.33 8.69 20.31ZM10.68 18.96C10.78 18.74 10.87 18.55 10.87 18.52C10.87 18.49 10.86 18.4 10.84 18.32C10.82 18.24 10.78 18.07 10.76 17.95C10.73 17.83 10.67 17.53 10.62 17.29C10.56 17.05 10.51 16.8 10.5 16.73C10.47 16.59 10.4 16.28 10.27 15.69C10.14 15.07 10.08 14.8 9.99 14.37C9.89 13.9 9.84 13.65 9.76 13.28C9.73 13.14 9.64 12.74 9.57 12.39C9.5 12.05 9.43 11.73 9.42 11.68C9.39 11.58 9.29 11.09 9.19 10.65C9.14 10.37 8.9 9.24 8.84 9C8.74 8.5 8.68 8.24 8.62 7.94C8.58 7.75 8.51 7.44 8.46 7.24C8.21 6.11 8.14 5.29 8.26 4.71C8.33 4.35 8.33 4.34 8.26 4.31C8.18 4.28 7.52 4.28 7.44 4.31C7.4 4.32 7.37 4.36 7.36 4.39C7.34 4.49 7.39 5.38 7.45 5.71C7.5 6.03 7.58 6.49 7.66 6.84C7.69 6.96 7.72 7.14 7.74 7.23C7.78 7.38 7.91 7.97 7.98 8.29C7.99 8.38 8.04 8.57 8.07 8.71C8.1 8.86 8.15 9.11 8.19 9.27C8.22 9.42 8.26 9.59 8.27 9.64C8.28 9.69 8.32 9.86 8.35 10.02C8.38 10.17 8.43 10.36 8.44 10.45C8.46 10.53 8.5 10.72 8.54 10.88C8.57 11.03 8.62 11.28 8.66 11.43C8.75 11.85 8.87 12.43 8.92 12.65C8.95 12.76 8.99 12.96 9.02 13.09C9.05 13.21 9.09 13.41 9.11 13.52C9.15 13.7 9.23 14.06 9.45 15.08C9.5 15.28 9.57 15.63 9.62 15.84C9.66 16.05 9.73 16.35 9.76 16.5C9.79 16.64 9.84 16.85 9.86 16.96C9.89 17.07 9.94 17.32 9.98 17.5C10.02 17.69 10.06 17.89 10.07 17.95C10.12 18.16 10.28 18.9 10.32 19.09C10.36 19.29 10.4 19.36 10.46 19.35C10.47 19.35 10.57 19.17 10.68 18.96ZM11.34 17.56C11.36 17.53 11.46 17.34 11.56 17.13L11.75 16.75L11.7 16.52C11.67 16.4 11.6 16.09 11.55 15.83C11.5 15.57 11.43 15.26 11.41 15.15C11.38 15.03 11.34 14.83 11.32 14.7C11.22 14.25 11.1 13.66 11.04 13.38C11.01 13.26 10.9 12.74 10.8 12.24C10.7 11.74 10.59 11.23 10.57 11.11C10.54 10.99 10.5 10.79 10.47 10.67C10.43 10.46 10.41 10.35 10.29 9.78C10.26 9.66 10.22 9.47 10.19 9.35C10.01 8.48 9.77 7.27 9.72 7C9.65 6.52 9.62 6.02 9.65 5.68C9.7 5.18 9.8 4.88 10.04 4.57C10.11 4.47 10.17 4.38 10.17 4.36C10.17 4.3 10.07 4.28 9.63 4.29C9.11 4.3 9.13 4.29 9.03 4.55C8.92 4.86 8.88 5.07 8.86 5.46C8.84 6.09 8.91 6.63 9.15 7.75C9.18 7.9 9.25 8.23 9.3 8.48C9.35 8.73 9.42 9.06 9.45 9.21C9.49 9.35 9.53 9.55 9.55 9.64C9.56 9.73 9.6 9.9 9.62 10.02C9.65 10.13 9.77 10.71 9.9 11.29C10.02 11.88 10.15 12.51 10.19 12.69C10.23 12.87 10.27 13.06 10.28 13.12C10.3 13.18 10.34 13.39 10.39 13.6C10.47 13.98 10.49 14.06 10.57 14.44C10.59 14.56 10.64 14.78 10.67 14.93C10.7 15.07 10.79 15.5 10.87 15.87C11.17 17.28 11.22 17.53 11.25 17.57C11.28 17.61 11.3 17.6 11.34 17.56ZM12.39 15.42C12.5 15.2 12.58 15 12.58 14.96C12.58 14.93 12.5 14.47 12.39 13.96C11.97 11.84 11.63 10.13 11.4 8.94C11.26 8.24 11.14 7.62 11.13 7.56C11.07 7.28 11.03 6.92 11.02 6.59C10.99 5.84 11.16 5.31 11.54 4.97C11.76 4.76 12.09 4.59 12.42 4.51C12.5 4.49 12.6 4.45 12.66 4.42C12.76 4.39 12.77 4.37 12.75 4.34C12.72 4.31 12.61 4.31 12.02 4.31C11.35 4.31 11.31 4.31 11.22 4.36C10.9 4.52 10.61 4.86 10.46 5.25C10.33 5.6 10.3 5.8 10.3 6.35C10.3 6.89 10.32 7.07 10.45 7.74C10.49 7.93 10.63 8.64 10.77 9.3C10.9 9.96 11.11 11 11.23 11.61C11.36 12.21 11.52 13.05 11.61 13.46C11.69 13.87 11.83 14.55 11.91 14.97C12 15.39 12.07 15.75 12.08 15.78C12.09 15.8 12.11 15.82 12.14 15.81C12.18 15.81 12.24 15.72 12.39 15.42ZM15.26 10.1C15.28 10.08 15.32 10.01 15.36 9.94C15.39 9.88 15.44 9.79 15.47 9.74C15.5 9.69 15.62 9.48 15.74 9.26C17.33 6.42 18.46 5.23 20.19 4.6C20.74 4.4 20.77 4.38 20.72 4.33C20.7 4.3 20.49 4.3 19.84 4.3L18.99 4.3L18.75 4.47C18.4 4.7 18.14 4.93 17.88 5.23C17.35 5.86 16.85 6.66 16.18 7.99C15.9 8.55 15.7 8.91 15.7 8.87C15.7 8.79 16.68 6.53 17.08 5.69C17.25 5.33 17.52 4.84 17.68 4.58C17.8 4.4 17.81 4.34 17.72 4.31C17.69 4.29 17.42 4.28 17.12 4.28C16.68 4.28 16.57 4.29 16.53 4.32C16.48 4.35 16.48 4.38 16.47 4.91C16.45 5.53 16.42 5.78 16.27 6.39C16.08 7.15 15.46 9.03 15.42 8.93C15.42 8.92 15.49 8.6 15.59 8.23C15.82 7.35 15.83 7.28 15.9 6.93C16 6.39 16.01 6.22 16.01 5.78C16.01 5.41 16.01 5.32 15.96 5.16C15.86 4.78 15.62 4.36 15.46 4.31C15.42 4.29 15.18 4.28 14.86 4.28C14.15 4.28 14.09 4.32 14.49 4.52C15.04 4.81 15.36 5.31 15.47 6.07C15.5 6.32 15.5 6.98 15.47 7.34C15.42 7.81 15.29 8.58 15.16 9.16C15.1 9.4 15.06 9.63 15.01 9.84C14.98 9.99 15 10.02 15.12 10.1C15.21 10.15 15.21 10.15 15.26 10.1Z"/>',
-            width: 24,
-            height: 24,
+          id: "friendly",
+          name: { it: "Cordiale", en: "Friendly", es: "Cordial", fr: "Cordial" },
+          draft: {
+            it: "Ciao Marco, ci dispiace: dopo un viaggio lungo meritavi una porta aperta, non un'ora al telefono. Stiamo ricostruendo cosa non ha funzionato con il tuo arrivo. Se ti va, scrivici: vorremmo sentire da te com'è andata.",
+            en: "Hi Marco, we're sorry: after a long journey you deserved an open door, not an hour on the phone. We're looking into what went wrong with your arrival. If you'd like, drop us a line: we'd love to hear your side.",
+            es: "Hola, Marco: lo sentimos. Tras un viaje largo merecías una puerta abierta, no una hora al teléfono. Estamos revisando qué falló con tu llegada. Si te apetece, escríbenos: nos gustaría que nos contaras cómo fue.",
+            fr: "Bonjour Marco, nous sommes désolés : après un long voyage, vous méritiez une porte ouverte, pas une heure au téléphone. Nous cherchons ce qui n'a pas fonctionné à votre arrivée. Écrivez-nous si vous le souhaitez : nous aimerions savoir comment cela s'est passé.",
           },
-          color: "#0F51EC",
+        },
+        {
+          id: "warm",
+          name: { it: "Caloroso", en: "Warm", es: "Cálido", fr: "Chaleureux" },
+          draft: {
+            it: "Caro Marco, arrivare stanchi e non trovare nessuno è l'opposto dell'accoglienza a cui teniamo. Ti chiediamo scusa di cuore per quell'ora passata fuori. Ci farebbe piacere parlarne con te e poterti accogliere, un giorno, come si deve.",
+            en: "Dear Marco, arriving tired and finding no one is the opposite of the welcome we care about. We're truly sorry for that hour you spent outside. We'd love to talk it over with you and, one day, welcome you the way we should have.",
+            es: "Querido Marco: llegar cansado y no encontrar a nadie es lo contrario de la acogida que queremos dar. Te pedimos perdón de corazón por esa hora fuera. Nos encantaría hablarlo contigo y poder recibirte, algún día, como mereces.",
+            fr: "Cher Marco, arriver fatigué et ne trouver personne, c'est l'inverse de l'accueil qui nous tient à cœur. Nous vous demandons sincèrement pardon pour cette heure passée dehors. Nous serions heureux d'en parler avec vous et de vous accueillir, un jour, comme il se doit.",
+          },
+        },
+        {
+          id: "formal",
+          name: { it: "Formale", en: "Formal", es: "Formal", fr: "Formel" },
+          draft: {
+            it: "Gentile Marco, La ringraziamo per la segnalazione e ci scusiamo per l'attesa al Suo arrivo. Quanto descrive non corrisponde al servizio che intendiamo offrire. Stiamo verificando l'accaduto e restiamo a Sua disposizione per un contatto diretto.",
+            en: "Dear Marco, thank you for your feedback. Please accept our apologies for the wait on your arrival. What you describe does not reflect the service we aim to provide. We are looking into the matter and remain available should you wish to contact us directly.",
+            es: "Estimado Marco: le agradecemos su comentario y le pedimos disculpas por la espera a su llegada. Lo que describe no corresponde al servicio que queremos ofrecer. Estamos verificando lo ocurrido y quedamos a su disposición para un contacto directo.",
+            fr: "Cher Monsieur, nous vous remercions de votre retour et vous prions de nous excuser pour l'attente à votre arrivée. Ce que vous décrivez ne correspond pas au service que nous souhaitons offrir. Nous vérifions ce qui s'est passé et restons à votre disposition.",
+          },
         },
       ],
-      coming: [{ name: "Airbnb", icon: "simple-icons:airbnb", color: "#FF5A5F" }],
-      todayLabel: { it: "Oggi:", en: "Today:", es: "Hoy:", fr: "Aujourd'hui :" },
-      comingLabel: { it: "In arrivo:", en: "Coming soon:", es: "Próximamente:", fr: "Bientôt :" },
-      and: { it: "e", en: "and", es: "y", fr: "et" },
-      faq: {
-        q: {
-          it: "Funziona con Booking e Tripadvisor?",
-          en: "Does it work with Booking and Tripadvisor?",
-          es: "¿Funciona con Booking y Tripadvisor?",
-          fr: "Est-ce que ça marche avec Booking et Tripadvisor ?",
-        },
-        a: {
-          it: "Sì, insieme a Google, Expedia, Hotels.com e Vrbo. Stiamo aggiungendo Airbnb. Usi un'altra piattaforma?",
-          en: "Yes, together with Google, Expedia, Hotels.com and Vrbo. We are adding Airbnb. Do you use another platform?",
-          es: "Sí, junto con Google, Expedia, Hotels.com y Vrbo. Estamos añadiendo Airbnb. ¿Usas otra plataforma?",
-          fr: "Oui, en plus de Google, Expedia, Hotels.com et Vrbo. Nous ajoutons Airbnb. Vous utilisez une autre plateforme ?",
-        },
-        contact: {
-          label: { it: "Scrivici a stellar@flylabs.ai", en: "Write to stellar@flylabs.ai", es: "Escríbenos a stellar@flylabs.ai", fr: "Écrivez-nous à stellar@flylabs.ai" },
-          href: {
-            it: "mailto:stellar@flylabs.ai?subject=Stellar%20Reviews%3A%20piattaforma%20da%20aggiungere",
-            en: "mailto:stellar@flylabs.ai?subject=Stellar%20Reviews%3A%20platform%20request",
-            es: "mailto:stellar@flylabs.ai?subject=Stellar%20Reviews%3A%20solicitud%20de%20plataforma",
-            fr: "mailto:stellar@flylabs.ai?subject=Stellar%20Reviews%20%3A%20demande%20de%20plateforme",
-          },
-        },
+    },
+    // Link all'app. L'azione principale è l'iscrizione, la demo la seconda.
+    // /prova non è linkata da qui (decisione 2026-12-23, vedi PLAN.md).
+    // `stellarAppUrl` aggiunge ?lang per le altre lingue.
+    app: {
+      demo: {
+        label: { it: "Guarda la demo", en: "See the demo", es: "Ver la demo", fr: "Voir la démo" },
+        path: "/demo",
       },
-      pricingNote: {
-        it: "Le piattaforme in arrivo non sono comprese nei piani finché non sono disponibili.",
-        en: "Coming platforms are not included in the plans until they are available.",
-        es: "Las plataformas que llegarán no están incluidas en los planes hasta que estén disponibles.",
-        fr: "Les plateformes à venir ne sont pas incluses dans les offres tant qu'elles ne sont pas disponibles.",
+      signup: {
+        label: { it: "Inizia gratis", en: "Start for free", es: "Empieza gratis", fr: "Commencer gratuitement" },
+        path: "/iscrizione",
+      },
+      pricing: {
+        label: { it: "Vedi tutti i piani", en: "See all plans", es: "Ver todos los planes", fr: "Voir toutes les offres" },
+        path: "/prezzi",
       },
     },
+    // Piattaforme: unico elenco del sito, per toglierne o aggiungerne una basta
+    // questa lista. Solo i nomi, tutti nello stesso carattere, senza loghi
+    // (linee guida sui marchi delle piattaforme). In arrivo: mai mostrate come disponibili (Codice del
+    // Consumo, artt. 21-22), sempre dietro "In arrivo", senza date.
+    platforms: {
+      title: { it: "Le tue recensioni in un posto solo", en: "Your reviews in one place", es: "Tus reseñas en un solo lugar", fr: "Vos avis au même endroit" },
+      today: ["Google", "Booking.com", "Tripadvisor", "Expedia", "Hotels.com", "Vrbo"],
+      coming: { it: "In arrivo: Airbnb.", en: "Coming soon: Airbnb.", es: "Próximamente: Airbnb.", fr: "Bientôt : Airbnb." },
+      disclaimer: {
+        it: "Se colleghi il tuo account Google, le recensioni arrivano dalla sua interfaccia ufficiale. Negli altri casi Stellar legge le pagine pubbliche della tua struttura: è un servizio indipendente, non affiliato né autorizzato dalle piattaforme, e la lettura può interrompersi o essere sospesa. Tutti i marchi appartengono ai rispettivi titolari.",
+        en: "If you connect your Google account, reviews come through its official interface. In all other cases, Stellar reads your property's public pages: it is an independent service, not affiliated with or authorised by the platforms, and reading may stop or be suspended. All trademarks belong to their respective owners.",
+        es: "Si conectas tu cuenta de Google, las reseñas llegan a través de su interfaz oficial. En los demás casos, Stellar lee las páginas públicas de tu alojamiento: es un servicio independiente, no afiliado a las plataformas ni autorizado por ellas, y la lectura puede interrumpirse o suspenderse. Todas las marcas pertenecen a sus respectivos titulares.",
+        fr: "Si vous connectez votre compte Google, les avis arrivent par son interface officielle. Dans les autres cas, Stellar lit les pages publiques de votre établissement : c'est un service indépendant, ni affilié aux plateformes ni autorisé par elles, et la lecture peut s'interrompre ou être suspendue. Toutes les marques appartiennent à leurs titulaires respectifs.",
+      },
+    },
+    how: {
+      title: { it: "Dalla recensione alla risposta", en: "From review to reply", es: "De la reseña a la respuesta", fr: "De l'avis à la réponse" },
+      steps: [
+        {
+          title: { it: "Collega la tua scheda", en: "Connect your listing", es: "Conecta tu ficha", fr: "Connectez votre fiche" },
+          body: {
+            it: "Per Google accedi con il tuo account, per le altre incolli il link della scheda. Una piattaforma basta per cominciare.",
+            en: "For Google, sign in with your account. For the others, paste the link to your listing. One platform is enough to start.",
+            es: "Para Google, accede con tu cuenta. Para las demás, pega el enlace de tu ficha. Con una plataforma basta para empezar.",
+            fr: "Pour Google, connectez-vous avec votre compte. Pour les autres, collez le lien de votre fiche. Une plateforme suffit pour commencer.",
+          },
+        },
+        {
+          title: { it: "Trova la bozza già pronta", en: "Find the draft ready", es: "Encuentra el borrador listo", fr: "Trouvez le brouillon déjà prêt" },
+          body: {
+            it: "Se hai già risposto ad almeno tre recensioni, partiamo dal tuo modo di scrivere. Altrimenti scegli uno stile.",
+            en: "If you have already replied to at least three reviews, we start from the way you write. Otherwise, you pick a style.",
+            es: "Si ya has respondido al menos a tres reseñas, partimos de tu forma de escribir. Si no, eliges un estilo.",
+            fr: "Si vous avez déjà répondu à au moins trois avis, nous partons de votre façon d'écrire. Sinon, vous choisissez un style.",
+          },
+        },
+        {
+          title: { it: "Rileggi e pubblica", en: "Read it and publish", es: "Revisa y publica", fr: "Relisez et publiez" },
+          body: {
+            it: "Copi la risposta e la incolli sulla piattaforma. Se colleghi Google, in prova e con i piani a pagamento la pubblichi dall'app.",
+            en: "Copy the reply and paste it on the platform. If you connect Google, you can publish it from the app during the trial and on paid plans.",
+            es: "Copias la respuesta y la pegas en la plataforma. Si conectas Google, la publicas desde la app durante la prueba y con los planes de pago.",
+            fr: "Copiez la réponse et collez-la sur la plateforme. Si vous connectez Google, vous la publiez depuis l'application pendant l'essai et avec les offres payantes.",
+          },
+        },
+      ] satisfies { title: Localized; body: Localized }[],
+    },
     // Schermate reali della demo pubblica (dati di esempio), una per lingua:
-    // l'interfaccia è nei pixel. Una piattaforma in arrivo non deve mai
-    // sembrare già disponibile negli scatti (vedi platforms qui sopra).
+    // l'interfaccia è nei pixel. Rifatte il 2026-12-24
+    // sulla 0.63.0, senza menu laterale e con i loghi delle piattaforme nascosti. Una
+    // piattaforma in arrivo non deve mai sembrare già disponibile negli scatti.
     screens: {
       desktop: {
         src: {
-          it: "/products/stellar-reviews/demo-desktop-it.webp",
-          en: "/products/stellar-reviews/demo-desktop-en.webp",
-          es: "/products/stellar-reviews/demo-desktop-es.webp",
-          fr: "/products/stellar-reviews/demo-desktop-fr.webp",
+          it: "/products/stellar-reviews/inbox-it.webp",
+          en: "/products/stellar-reviews/inbox-en.webp",
+          es: "/products/stellar-reviews/inbox-es.webp",
+          fr: "/products/stellar-reviews/inbox-fr.webp",
         },
         alt: {
           it: "Stellar Reviews su computer. A sinistra la coda delle recensioni, a destra una recensione di Tripadvisor con la bozza di risposta dell’AI e le azioni di revisione.",
@@ -2141,151 +2173,217 @@ export const landing = {
           fr: "Stellar Reviews sur un téléphone. Un avis Tripadvisor et le brouillon de réponse à relire avant publication.",
         },
       },
+      queue: {
+        src: {
+          it: "/products/stellar-reviews/queue-it.webp",
+          en: "/products/stellar-reviews/queue-en.webp",
+          es: "/products/stellar-reviews/queue-es.webp",
+          fr: "/products/stellar-reviews/queue-fr.webp",
+        },
+        alt: {
+          it: "La coda «Da rivedere con cura»: cinque recensioni negative, con voto, struttura e data.",
+          en: "The queue of reviews to check with care: five negative reviews, with rating, property and date.",
+          es: "La cola de reseñas que revisar con cuidado: cinco reseñas negativas, con nota, alojamiento y fecha.",
+          fr: "La file des avis à relire avec soin : cinq avis négatifs, avec note, établissement et date.",
+        },
+      },
       caption: {
-        it: "Dalla demo pubblica, con dati di esempio. Stellar propone la risposta, tu la rileggi, la copi e la pubblichi sulla piattaforma.",
-        en: "From the public demo, with sample data. Stellar suggests the reply, you read it through, copy it and post it on the platform.",
-        es: "De la demo pública, con datos de ejemplo. Stellar sugiere la respuesta, tú la lees, la copias y la publicas en la plataforma.",
-        fr: "Tiré de la démo publique, avec des données d'exemple. Stellar suggère la réponse, vous la relisez, la copiez et la publiez sur la plateforme.",
+        it: "Schermata della demo pubblica, con dati di esempio e senza i loghi delle piattaforme.",
+        en: "Screenshot of the public demo, with sample data and without the platform logos.",
+        es: "Captura de la demo pública, con datos de ejemplo y sin los logotipos de las plataformas.",
+        fr: "Capture de la démo publique, avec des données d'exemple et sans les logos des plateformes.",
       },
     },
-    problem: {
-      it: "Chi gestisce una struttura ricettiva risponde alle recensioni a mano: le legge su piattaforme diverse, le scrive una a una, spesso in un'altra lingua. E quelle senza risposta restano lì per mesi.",
-      en: "People running a hospitality business answer reviews by hand: they read them on several different platforms and write each reply one by one, often in another language. And the unanswered ones sit there for months.",
-      es: "Quien gestiona un negocio de hostelería responde las reseñas a mano: las lee en varias plataformas distintas y escribe cada respuesta una a una, a menudo en otro idioma. Y las que quedan sin respuesta se acumulan durante meses.",
-      fr: "Ceux qui gèrent un établissement d'hébergement répondent aux avis à la main : ils les lisent sur plusieurs plateformes différentes et rédigent chaque réponse une par une, souvent dans une autre langue. Et celles restées sans réponse s'accumulent pendant des mois.",
+    negative: {
+      title: {
+        it: "Le recensioni negative vengono prima",
+        en: "Negative reviews come first",
+        es: "Las reseñas negativas van primero",
+        fr: "Les avis négatifs passent en premier",
+      },
+      body: {
+        it: "Le trovi in cima alla coda. I fatti da controllare sono in una nota accanto alla bozza, che non promette mai rimborsi o sconti al posto tuo.",
+        en: "They sit at the top of the queue. The facts to check are in a note next to the draft, which never promises refunds or discounts on your behalf.",
+        es: "Las encuentras al principio de la cola. Los hechos que hay que comprobar están en una nota junto al borrador, que nunca promete reembolsos ni descuentos en tu nombre.",
+        fr: "Ils sont en haut de la file. Les faits à vérifier sont dans une note à côté du brouillon, qui ne promet jamais de remboursement ou de remise à votre place.",
+      },
     },
-    solution: {
-      it: "Stellar Reviews è un sistema completo di gestione delle recensioni su più piattaforme (Google, Tripadvisor, Booking, Expedia, Hotels.com e Vrbo), integrato con i modelli di AI più avanzati. Raccoglie ogni giorno le recensioni nuove e prepara per te bozze di risposta personalizzate nel tuo stile, che migliora nel tempo grazie ai tuoi feedback. Tu le rileggi e le pubblichi: l'ultima parola resta sempre tua.",
-      en: "Stellar Reviews is a complete review management system across platforms (Google, Tripadvisor, Booking, Expedia, Hotels.com and Vrbo), built on the most advanced AI models. Every day it gathers new reviews and prepares personalised reply drafts in your style, getting better over time from your feedback. You read them and publish them: the final word is always yours.",
-      es: "Stellar Reviews es un sistema completo de gestión de reseñas multiplataforma (Google, Tripadvisor, Booking, Expedia, Hotels.com y Vrbo), construido sobre los modelos de IA más avanzados. Cada día reúne las nuevas reseñas y prepara borradores de respuesta personalizados con tu estilo, que mejoran con el tiempo gracias a tus comentarios. Tú los lees y los publicas: la última palabra es siempre tuya.",
-      fr: "Stellar Reviews est un système complet de gestion des avis multiplateforme (Google, Tripadvisor, Booking, Expedia, Hotels.com et Vrbo), construit sur les modèles d'IA les plus avancés. Chaque jour, il rassemble les nouveaux avis et prépare des brouillons de réponse personnalisés dans votre style, qui s'améliorent avec le temps grâce à vos retours. Vous les relisez et les publiez : le dernier mot vous revient toujours.",
-    },
-    featuresTitle: { it: "Cosa fa", en: "What it does", es: "Qué hace", fr: "Ce qu'il fait" },
+    featuresTitle: { it: "Pensato per chi ha poco tempo", en: "Made for people short on time", es: "Pensado para quien tiene poco tiempo", fr: "Pensé pour ceux qui manquent de temps" },
     features: [
       {
-        title: { it: "Ogni mattina", en: "Every morning", es: "Cada mañana", fr: "Chaque matin" },
+        icon: "lucide:languages",
+        title: { it: "Rispondi nella lingua dell'ospite", en: "Reply in the guest's language", es: "Responde en el idioma del huésped", fr: "Répondez dans la langue du client" },
         body: {
-          it: "Legge le recensioni nuove da Google, Tripadvisor, Booking, Expedia, Hotels.com e Vrbo e prepara una bozza di risposta, nella lingua di chi ha scritto.",
-          en: "It reads new reviews from Google, Tripadvisor, Booking, Expedia, Hotels.com and Vrbo and drafts a reply in the reviewer's own language.",
-          es: "Lee las nuevas reseñas de Google, Tripadvisor, Booking, Expedia, Hotels.com y Vrbo y redacta una respuesta en el idioma de quien la escribió.",
-          fr: "Il lit les nouveaux avis Google, Tripadvisor, Booking, Expedia, Hotels.com et Vrbo et rédige une réponse dans la langue de leur auteur.",
+          it: "Leggi la traduzione della recensione e della bozza prima di pubblicare.",
+          en: "Read the translation of the review and of the draft before you publish.",
+          es: "Lees la traducción de la reseña y del borrador antes de publicar.",
+          fr: "Lisez la traduction de l'avis et du brouillon avant de publier.",
         },
       },
       {
-        title: { it: "La voce della tua struttura", en: "Your property's voice", es: "La voz de tu alojamiento", fr: "La voix de votre établissement" },
+        icon: "lucide:history",
+        title: { it: "Recupera le recensioni arretrate", en: "Catch up on the backlog", es: "Recupera las que quedaron atrás", fr: "Rattrapez le retard" },
         body: {
-          it: "Le bozze seguono il tuo tono: scegli uno stile pronto (cordiale, caloroso, formale) e rendi il profilo più preciso con indicazioni sul tuo modo di scrivere.",
-          en: "Drafts follow your tone: pick a ready-made style (friendly, warm, formal) and sharpen the profile with notes on how you write.",
-          es: "Los borradores siguen tu tono: elige un estilo predefinido (cercano, cálido, formal) y afina el perfil con notas sobre cómo escribes.",
-          fr: "Les brouillons suivent votre ton : choisissez un style prêt à l'emploi (convivial, chaleureux, formel) et affinez le profil avec des notes sur votre façon d'écrire.",
+          it: "Con i piani a pagamento, le risposte che non usi nel mese servono per quelle ancora senza risposta.",
+          en: "With paid plans, the replies you don't use in the month go to older unanswered reviews.",
+          es: "Con los planes de pago, las respuestas que no usas en el mes sirven para las reseñas atrasadas.",
+          fr: "Avec les offres payantes, les réponses non utilisées dans le mois servent aux avis en retard.",
         },
       },
       {
-        title: { it: "Riscrivi con un clic", en: "Rewrite in one click", es: "Reescribe con un clic", fr: "Réécrire en un clic" },
+        icon: "lucide:users",
+        title: { it: "Dividi il lavoro con il team", en: "Share the work with your team", es: "Reparte el trabajo con el equipo", fr: "Partagez le travail avec l'équipe" },
         body: {
-          it: "Da ogni bozza chiedi una versione più breve, più formale o più calorosa, oppure dai un'indicazione libera.",
-          en: "From any draft, ask for a shorter, more formal or warmer version, or give your own instruction.",
-          es: "Desde cualquier borrador, pide una versión más corta, más formal o más cálida, o da tu propia instrucción.",
-          fr: "Depuis n'importe quel brouillon, demandez une version plus courte, plus formelle ou plus chaleureuse, ou donnez votre propre consigne.",
+          it: "Con i piani a pagamento inviti i colleghi e decidi chi può rispondere e chi può solo leggere. Da Premium gestisci più strutture.",
+          en: "With paid plans, invite colleagues and decide who can reply and who can only read. From Premium up, you manage several properties.",
+          es: "Con los planes de pago invitas a tus compañeros y decides quién puede responder y quién solo leer. Desde Premium gestionas varios alojamientos.",
+          fr: "Avec les offres payantes, invitez vos collègues et décidez qui peut répondre et qui peut seulement lire. À partir de Premium, vous gérez plusieurs établissements.",
         },
       },
       {
-        title: { it: "La pubblicazione resta tua", en: "You do the publishing", es: "La publicación es cosa tuya", fr: "La publication reste entre vos mains" },
+        icon: "lucide:mail",
+        title: { it: "Ricevi un riepilogo via email", en: "Get a summary by email", es: "Recibe un resumen por email", fr: "Recevez un récapitulatif par e-mail" },
         body: {
-          it: "Copi la bozza, la incolli sulla piattaforma e segni «Ho pubblicato». Stellar Reviews non pubblica niente da solo.",
-          en: "You copy the draft, paste it on the platform and mark it “Published”. Stellar Reviews never publishes anything on its own.",
-          es: "Copias el borrador, lo pegas en la plataforma y lo marcas como «Publicada». Stellar Reviews nunca publica nada por su cuenta.",
-          fr: "Vous copiez le brouillon, le collez sur la plateforme et le marquez « Publié ». Stellar Reviews ne publie jamais rien de lui-même.",
+          it: "Ogni giorno, ogni settimana o ogni mese, come preferisci. E dal telefono fai tutto, come dal computer.",
+          en: "Every day, week or month, as you prefer. And you can do everything from your phone, just like on a computer.",
+          es: "Cada día, cada semana o cada mes, como prefieras. Y desde el móvil lo haces todo, igual que en el ordenador.",
+          fr: "Chaque jour, chaque semaine ou chaque mois, à votre choix. Et vous faites tout depuis votre téléphone, comme sur ordinateur.",
         },
       },
-      {
-        title: { it: "Prima le recensioni delicate", en: "Sensitive reviews first", es: "Primero las reseñas delicadas", fr: "Les avis sensibles d'abord" },
-        body: {
-          it: "Voti bassi e reclami sono messi in evidenza. Puoi filtrare per piattaforma, stelle e periodo.",
-          en: "Low ratings and complaints are highlighted. You can filter by platform, stars and date range.",
-          es: "Las valoraciones bajas y las quejas aparecen destacadas. Puedes filtrar por plataforma, estrellas y rango de fechas.",
-          fr: "Les notes basses et les plaintes sont mises en avant. Vous pouvez filtrer par plateforme, étoiles et période.",
-        },
-      },
-      {
-        title: { it: "Più strutture, un solo team", en: "Several properties, one team", es: "Varios alojamientos, un solo equipo", fr: "Plusieurs établissements, une seule équipe" },
-        body: {
-          it: "Passi da una struttura all'altra e inviti collaboratori con ruoli diversi: titolare, operatore, sola lettura.",
-          en: "Switch between properties and invite teammates with different roles: owner, operator, read-only.",
-          es: "Cambia de un alojamiento a otro e invita a compañeros con distintos roles: propietario, operador, solo lectura.",
-          fr: "Passez d'un établissement à l'autre et invitez des collègues avec différents rôles : propriétaire, opérateur, lecture seule.",
-        },
-      },
-      {
-        title: { it: "Riepilogo via email", en: "Email digest", es: "Resumen por email", fr: "Récapitulatif par e-mail" },
-        body: {
-          it: "Le bozze pronte ti arrivano per email ogni giorno, ogni settimana o ogni mese, come preferisci, con le notifiche nell'app.",
-          en: "Ready drafts reach you by email every day, week or month, as you prefer, with notifications in the app.",
-          es: "Los borradores listos te llegan por email cada día, semana o mes, como prefieras, con notificaciones en la app.",
-          fr: "Les brouillons prêts vous arrivent par e-mail chaque jour, semaine ou mois, au choix, avec des notifications dans l'application.",
-        },
-      },
-      {
-        title: { it: "Anche dal telefono", en: "On your phone too", es: "También desde el móvil", fr: "Aussi sur téléphone" },
-        body: {
-          it: "Funziona su telefono, tablet e computer, e si installa come app sulla schermata home.",
-          en: "It works on phone, tablet and computer, and installs as an app on your home screen.",
-          es: "Funciona en móvil, tablet y ordenador, y se instala como app en tu pantalla de inicio.",
-          fr: "Il fonctionne sur téléphone, tablette et ordinateur, et s'installe comme une application sur votre écran d'accueil.",
-        },
-      },
-      {
-        title: { it: "Trasparenza sull'AI", en: "Transparent about AI", es: "Transparencia sobre la IA", fr: "Transparence sur l'IA" },
-        body: {
-          it: "Le bozze sono marcate come generate dall'AI (AI Act, art. 50). Chiunque può controllare un testo su",
-          en: "Drafts are marked as AI-generated (AI Act, art. 50). Anyone can check a text at",
-          es: "Los borradores se marcan como generados por IA (AI Act, art. 50). Cualquiera puede verificar un texto en",
-          fr: "Les brouillons sont signalés comme générés par l'IA (AI Act, art. 50). Chacun peut vérifier un texte sur",
-        },
-        link: "verify",
-      },
-      {
-        title: { it: "Multilingua, dati al sicuro", en: "Multilingual, data kept safe", es: "Multilingüe, datos seguros", fr: "Multilingue, données protégées" },
-        body: {
-          it: "Risponde nella lingua di chi ha scritto. I dati restano in Europa (Francoforte), con DPA pronto per il GDPR, e le bozze rispettano gli obblighi di trasparenza dell'AI Act.",
-          en: "It replies in the reviewer's language. Data stays in Europe (Frankfurt) with a GDPR-ready DPA, and drafts meet the AI Act's transparency rules.",
-          es: "Responde en el idioma de quien escribió la reseña. Los datos se quedan en Europa (Fráncfort) con un DPA conforme al RGPD, y los borradores cumplen las normas de transparencia del AI Act.",
-          fr: "Il répond dans la langue de l'auteur de l'avis. Les données restent en Europe (Francfort) avec un DPA conforme au RGPD, et les brouillons respectent les règles de transparence de l'AI Act.",
-        },
-      },
-    ] satisfies { title: Localized; body: Localized; link?: "verify" }[],
-    modesTitle: { it: "Come lo attivi", en: "How to get it", es: "Cómo activarlo", fr: "Comment l'activer" },
-    // Il self-service ora esiste: viene prima ed è la via evidenziata. Il su
-    // misura è l'offerta business, con l'audit gratuito.
-    modeSaas: {
-      title: { it: "Self-service, la web app", en: "Self-service, the web app", es: "Self-service, la web app", fr: "En libre-service, l'application web" },
+    ] satisfies { icon: string; title: Localized; body: Localized }[],
+    // Il caso è il progetto su misura da cui è nato il prodotto, non un
+    // cliente della web app: il numero (dal documento Sanity del caso) va
+    // sempre insieme a questa precisazione.
+    origin: {
+      value: "1000+",
+      valueLabel: { it: "recensioni analizzate", en: "reviews analysed", es: "reseñas analizadas", fr: "avis analysés" },
+      title: { it: "Nato in una struttura ricettiva in Sardegna", en: "Born at a holiday property in Sardinia", es: "Nacido en un alojamiento turístico de Cerdeña", fr: "Né dans un hébergement touristique en Sardaigne" },
       body: {
-        it: "Stellar Reviews è online su stellar.flylabs.ai. Da 24 € al mese (IVA inclusa), con piano gratuito e 14 giorni di prova delle funzioni Premium. Ti iscrivi da solo con la tua email, senza carta.",
-        en: "Stellar Reviews is live at stellar.flylabs.ai. From €24 a month (VAT included), with a free plan and a 14-day trial of the Premium features. Sign up on your own with your email, no card needed.",
-        es: "Stellar Reviews está disponible en stellar.flylabs.ai. Desde 24 € al mes (IVA incluido), con plan gratuito y 14 días de prueba de las funciones Premium. Te registras tú mismo con tu email, sin tarjeta.",
-        fr: "Stellar Reviews est disponible sur stellar.flylabs.ai. À partir de 24 € TTC par mois, avec une offre gratuite et un essai de 14 jours des fonctions Premium. Vous vous inscrivez vous-même avec votre e-mail, sans carte.",
+        it: "Prima di diventare un'app, era un progetto su misura per chi rispondeva a mano, in più lingue, su tre piattaforme.",
+        en: "Before it became an app, it was a custom project for a team replying by hand, in several languages, on three platforms.",
+        es: "Antes de ser una app, era un proyecto a medida para un equipo que respondía a mano, en varios idiomas y en tres plataformas.",
+        fr: "Avant de devenir une application, c'était un projet sur mesure pour une équipe qui répondait à la main, en plusieurs langues, sur trois plateformes.",
       },
-    } satisfies ProductMode,
-    modeCustom: {
-      title: { it: "Implementazione business su misura", en: "Custom business implementation", es: "Implementación a medida para empresas", fr: "Mise en place sur mesure pour les entreprises" },
-      body: {
-        it: "Per le aziende che vogliono un servizio dedicato lo implementiamo noi, sulle tue strutture e con le tue credenziali. Si parte da un audit gratuito delle recensioni (quante sono, quante senza risposta, come ti posizioni rispetto ai concorrenti), poi definiamo il tono di voce sul tuo storico di risposte e colleghiamo il flusso agli strumenti che usi già.",
-        en: "For businesses that want a dedicated service, we implement it for you, on your properties and with your own credentials. It starts with a free review audit (how many there are, how many are unanswered, how you compare to competitors), then we define the tone of voice from your past replies and connect the workflow to the tools you already use.",
-        es: "Para las empresas que quieren un servicio dedicado, lo implementamos por ti, en tus alojamientos y con tus propias credenciales. Empieza con una auditoría gratuita de las reseñas (cuántas hay, cuántas sin respuesta, cómo te comparas con la competencia), después definimos el tono de voz a partir de tus respuestas anteriores y conectamos el flujo con las herramientas que ya usas.",
-        fr: "Pour les entreprises qui veulent un service dédié, nous le mettons en place pour vous, sur vos établissements et avec vos propres identifiants. On commence par un audit gratuit de vos avis (combien il y en a, combien sont sans réponse, comment vous vous situez face à la concurrence), puis nous définissons le ton à partir de vos réponses passées et connectons le flux aux outils que vous utilisez déjà.",
-      },
-      cta: { it: "Richiedi l'audit gratuito", en: "Request the free audit", es: "Solicita la auditoría gratuita", fr: "Demander l'audit gratuit" },
-    } satisfies ProductMode,
-    caseLink: {
-      label: {
-        it: "Caso reale: come lo usa una struttura ricettiva in Sardegna →",
-        en: "Real case: how a hospitality business in Sardinia uses it →",
-        es: "Caso real: cómo lo usa un alojamiento turístico en Cerdeña →",
-        fr: "Cas réel : comment un hébergement touristique en Sardaigne l'utilise →",
-      },
+      link: { it: "Leggi com'è andata", en: "Read how it went", es: "Lee cómo fue", fr: "Lire l'histoire du projet" },
       href: "/work/ai-review-replies",
     },
-    back: { it: "← Tutti i prodotti", en: "← All products", es: "← Todos los productos", fr: "← Tous les produits" },
+    // Una sola fonte per i prezzi (decisione 2026-10-10): qui solo il piano
+    // gratuito con i suoi limiti e il "da", senza tabella. Il resto sta sulla
+    // pagina prezzi dell'app (verificata il 2026-12-23).
+    pricing: {
+      title: { it: "Parti gratis, paghi se ti serve di più", en: "Start free, pay if you need more", es: "Empieza gratis, paga si necesitas más", fr: "Commencez gratuitement, payez s'il vous en faut plus" },
+      free: {
+        price: { it: "Gratis", en: "Free", es: "Gratis", fr: "Gratuit" },
+        body: {
+          it: "3 risposte al mese, una piattaforma a scelta, lettura delle recensioni ogni 7 giorni. Per sempre.",
+          en: "3 replies a month, one platform of your choice, reviews read every 7 days. Forever.",
+          es: "3 respuestas al mes, una plataforma a elegir, lectura de las reseñas cada 7 días. Para siempre.",
+          fr: "3 réponses par mois, une plateforme au choix, lecture des avis tous les 7 jours. Pour toujours.",
+        },
+      },
+      paid: {
+        price: { it: "Da 24 € al mese", en: "From €24 a month", es: "Desde 24 € al mes", fr: "À partir de 24 € par mois" },
+        body: {
+          it: "IVA inclusa. 30 risposte al mese, più piattaforme e le recensioni arretrate. Disdici dall'app quando vuoi.",
+          en: "VAT included. 30 replies a month, several platforms and your review backlog. Cancel from the app whenever you like.",
+          es: "IVA incluido. 30 respuestas al mes, varias plataformas y las reseñas atrasadas. Cancela desde la app cuando quieras.",
+          fr: "TVA incluse. 30 réponses par mois, plusieurs plateformes et les avis en retard. Résiliez depuis l'application quand vous voulez.",
+        },
+      },
+      trial: {
+        it: "La prova di 14 giorni parte quando ti iscrivi. Alla fine scegli un piano o passi al Free, senza addebiti.",
+        en: "The 14-day trial starts when you sign up. At the end you pick a plan or move to Free, with no charges.",
+        es: "La prueba de 14 días empieza al registrarte. Al final eliges un plan o pasas al Free, sin cargos.",
+        fr: "L'essai de 14 jours commence à l'inscription. À la fin, vous choisissez une offre ou passez sur Free, sans frais.",
+      },
+    },
+    faqTitle: { it: "Domande frequenti", en: "Frequently asked questions", es: "Preguntas frecuentes", fr: "Questions fréquentes" },
+    faq: [
+      {
+        q: { it: "Le risposte partono da sole?", en: "Are replies published automatically?", es: "¿Las respuestas se publican solas?", fr: "Les réponses partent-elles toutes seules ?" },
+        a: {
+          it: "No. Ogni risposta la pubblica una persona della tua struttura, dopo averla letta.",
+          en: "No. Every reply is published by someone at your property, after reading it.",
+          es: "No. Cada respuesta la publica una persona de tu alojamiento, después de leerla.",
+          fr: "Non. Chaque réponse est publiée par une personne de votre établissement, après relecture.",
+        },
+      },
+      {
+        q: { it: "Non basta ChatGPT?", en: "Isn't ChatGPT enough?", es: "¿No basta con ChatGPT?", fr: "ChatGPT ne suffit-il pas ?" },
+        a: {
+          it: "Se ricevi poche recensioni, può bastare. In una chat però sei tu a cercare le recensioni, incollarle una a una e spiegare il tuo tono. Qui trovi le nuove recensioni con la bozza accanto, e la voce parte dalle risposte che hai già pubblicato.",
+          en: "If you get few reviews, it may be. In a chat, though, you have to find the reviews, paste them one by one and explain your tone. Here you find new reviews with the draft next to them, and the voice starts from the replies you have already published.",
+          es: "Si recibes pocas reseñas, puede bastar. Pero en un chat eres tú quien busca las reseñas, las pega una a una y explica tu tono. Aquí encuentras las reseñas nuevas con el borrador al lado, y la voz parte de las respuestas que ya has publicado.",
+          fr: "Si vous recevez peu d'avis, cela peut suffire. Mais dans une conversation, c'est vous qui cherchez les avis, les collez un par un et expliquez votre ton. Ici, vous trouvez les nouveaux avis avec le brouillon à côté, et la voix part des réponses que vous avez déjà publiées.",
+        },
+      },
+      {
+        q: { it: "Cosa vedo appena mi iscrivo?", en: "What do I see when I sign up?", es: "¿Qué veo al registrarme?", fr: "Que vois-je à l'inscription ?" },
+        a: {
+          it: "Una prima bozza su una tua recensione, se ce n'è una con testo che aspetta risposta. Quando la copi o la pubblichi partono le altre, altrimenti entro un giorno.",
+          en: "A first draft on one of your reviews, if there is one with text still waiting for a reply. Once you copy or publish it the others follow, otherwise within a day.",
+          es: "Un primer borrador sobre una de tus reseñas, si hay alguna con texto que espera respuesta. Cuando lo copias o lo publicas llegan los demás; si no, en el plazo de un día.",
+          fr: "Un premier brouillon sur l'un de vos avis, s'il y en a un avec du texte qui attend une réponse. Dès que vous le copiez ou le publiez, les autres suivent, sinon sous un jour.",
+        },
+      },
+      {
+        q: { it: "E se non ho mai risposto alle recensioni?", en: "What if I have never replied to reviews?", es: "¿Y si nunca he respondido a las reseñas?", fr: "Et si je n'ai jamais répondu aux avis ?" },
+        a: {
+          it: "Scegli uno stile fra cordiale, caloroso e formale, e lo correggi quando vuoi.",
+          en: "Pick a style, friendly, warm or formal, and adjust it whenever you like.",
+          es: "Eliges un estilo entre cordial, cálido y formal, y lo ajustas cuando quieras.",
+          fr: "Choisissez un style, cordial, chaleureux ou formel, et ajustez-le quand vous voulez.",
+        },
+      },
+      {
+        q: { it: "Dove sono i miei dati?", en: "Where is my data?", es: "¿Dónde están mis datos?", fr: "Où sont mes données ?" },
+        a: {
+          it: "Database e server sono a Francoforte. Alcuni fornitori, come quelli per l'AI e le email, trattano dati anche negli Stati Uniti, con le garanzie previste dal GDPR.",
+          en: "The database and servers are in Frankfurt. Some providers, such as those for AI and email, also process data in the United States, with the safeguards required by the GDPR.",
+          es: "La base de datos y los servidores están en Fráncfort. Algunos proveedores, como los de IA y email, también tratan datos en Estados Unidos, con las garantías previstas por el RGPD.",
+          fr: "La base de données et les serveurs sont à Francfort. Certains fournisseurs, comme ceux de l'IA et des e-mails, traitent aussi des données aux États-Unis, avec les garanties prévues par le RGPD.",
+        },
+        link: {
+          label: { it: "L'elenco dei fornitori", en: "The list of providers", es: "La lista de proveedores", fr: "La liste des fournisseurs" },
+          path: "/legal/subresponsabili",
+        },
+      },
+      {
+        q: { it: "Posso disdire quando voglio?", en: "Can I cancel whenever I want?", es: "¿Puedo cancelar cuando quiera?", fr: "Puis-je résilier quand je veux ?" },
+        a: {
+          it: "Sì, dall'app. Il piano resta attivo fino alla fine del periodo pagato, poi passi al Free.",
+          en: "Yes, from the app. The plan stays active until the end of the period you paid for, then you move to Free.",
+          es: "Sí, desde la app. El plan sigue activo hasta el final del periodo pagado y después pasas al Free.",
+          fr: "Oui, depuis l'application. L'offre reste active jusqu'à la fin de la période payée, puis vous passez sur Free.",
+        },
+      },
+      {
+        q: { it: "Usi un'altra piattaforma?", en: "Do you use another platform?", es: "¿Usas otra plataforma?", fr: "Vous utilisez une autre plateforme ?" },
+        a: {
+          it: "Scrivici quale: ci aiuta a decidere le prossime. Airbnb è in arrivo e non è compresa nei piani finché non è disponibile.",
+          en: "Tell us which one: it helps us decide what comes next. Airbnb is coming and is not included in the plans until it is available.",
+          es: "Escríbenos cuál: nos ayuda a decidir las próximas. Airbnb llegará y no está incluida en los planes hasta que esté disponible.",
+          fr: "Dites-nous laquelle : cela nous aide à choisir les prochaines. Airbnb arrive et n'est pas incluse dans les offres tant qu'elle n'est pas disponible.",
+        },
+        link: { label: { it: "stellar@flylabs.ai", en: "stellar@flylabs.ai", es: "stellar@flylabs.ai", fr: "stellar@flylabs.ai" }, href: "mailto:stellar@flylabs.ai?subject=Stellar%20Reviews" },
+      },
+    ] satisfies (Faq & { link?: { label: Localized; path?: string; href?: string } })[],
+    closing: {
+      title: { it: "Guarda cosa scriveremmo per te", en: "See what we would write for you", es: "Mira lo que escribiríamos por ti", fr: "Découvrez ce que nous écririons pour vous" },
+      body: {
+        it: "Ti iscrivi con la tua email, colleghi la scheda e trovi una prima bozza su una tua recensione vera. Senza carta.",
+        en: "Sign up with your email, connect your listing and find a first draft on one of your real reviews. No card needed.",
+        es: "Te registras con tu email, conectas la ficha y encuentras un primer borrador sobre una reseña tuya de verdad. Sin tarjeta.",
+        fr: "Inscrivez-vous avec votre e-mail, connectez votre fiche et découvrez un premier brouillon sur l'un de vos vrais avis. Sans carte.",
+      },
+      custom: {
+        it: "Gestisci un gruppo o una catena? Lo mettiamo in piedi con te, a partire da un audit gratuito delle recensioni.",
+        en: "Do you run a group or a chain? We set it up with you, starting from a free review audit.",
+        es: "¿Gestionas un grupo o una cadena? Lo ponemos en marcha contigo, a partir de una auditoría gratuita de las reseñas.",
+        fr: "Vous gérez un groupe ou une chaîne ? Nous le mettons en place avec vous, à partir d'un audit gratuit de vos avis.",
+      },
+      customCta: { it: "Richiedi l'audit gratuito", en: "Request the free audit", es: "Solicita la auditoría gratuita", fr: "Demander l'audit gratuit" },
+    },
   },
 
   wegroceryProduct: {
