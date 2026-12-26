@@ -1925,10 +1925,10 @@ export const landing = {
         lockup: "/products/stellar-reviews/logo-orizzontale.svg",
         name: "Stellar Reviews",
         tagline: {
-          it: "Bozze di risposta alle recensioni della tua struttura, scritte con la tua voce. Tu le rileggi e le pubblichi.",
-          en: "Draft replies to your property's reviews, written in your voice. You read them and publish.",
-          es: "Borradores de respuesta a las reseñas de tu alojamiento, escritos con tu voz. Tú los revisas y los publicas.",
-          fr: "Des brouillons de réponse aux avis de votre établissement, écrits avec votre voix. Vous les relisez et les publiez.",
+          it: "Bozze di risposta alle recensioni Google della tua struttura, scritte con la tua voce. Tu le rileggi e le pubblichi.",
+          en: "Draft replies to your property's Google reviews, written in your voice. You read them and publish.",
+          es: "Borradores de respuesta a las reseñas de Google de tu alojamiento, escritos con tu voz. Tú los revisas y los publicas.",
+          fr: "Des brouillons de réponse aux avis Google de votre établissement, écrits avec votre voix. Vous les relisez et les publiez.",
         },
         sector: { it: "Ricettivo e retail", en: "Hospitality and retail", es: "Hostelería y retail", fr: "Hôtellerie et commerce" },
         href: "/stellar-reviews",
@@ -1972,22 +1972,22 @@ export const landing = {
       it: {
         title: "Rispondere alle recensioni hotel con l'AI | Stellar Reviews",
         description:
-          "Bozze di risposta alle recensioni di hotel, B&B e case vacanza, scritte con la voce della tua struttura. Tu rileggi e pubblichi. Piano gratuito.",
+          "Bozze di risposta alle recensioni Google di hotel, B&B e case vacanza, scritte con la voce della tua struttura. Tu rileggi e pubblichi. Piano gratuito.",
       },
       en: {
         title: "Reply to hotel reviews with AI | Stellar Reviews",
         description:
-          "Draft replies to reviews for hotels, B&Bs and holiday homes, written in your property's voice. You read them and publish. Free plan available.",
+          "Draft replies to Google reviews for hotels, B&Bs and holiday homes, written in your property's voice. You read them and publish. Free plan available.",
       },
       es: {
         title: "Responder reseñas de hotel con IA | Stellar Reviews",
         description:
-          "Borradores de respuesta a las reseñas de hoteles, B&B y casas de vacaciones, con la voz de tu alojamiento. Tú los revisas y publicas. Plan gratuito.",
+          "Borradores de respuesta a las reseñas de Google de hoteles, B&B y casas de vacaciones, con la voz de tu alojamiento. Tú los revisas y publicas. Plan gratuito.",
       },
       fr: {
         title: "Répondre aux avis d'hôtel avec l'IA | Stellar Reviews",
         description:
-          "Des brouillons de réponse aux avis pour hôtels, chambres d'hôtes et locations, avec la voix de votre établissement. Vous relisez et publiez. Offre gratuite.",
+          "Des brouillons de réponse aux avis Google pour hôtels, chambres d'hôtes et locations, avec la voix de votre établissement. Vous relisez et publiez. Offre gratuite.",
       },
     },
     ogAlt: {
@@ -2005,10 +2005,10 @@ export const landing = {
       mark: { it: "già scritte", en: "already written", es: "ya escritas", fr: "déjà écrites" },
       after: { it: " con la tua voce", en: " in your voice", es: " con tu voz", fr: " avec votre voix" },
       intro: {
-        it: "Per hotel, B&B, campeggi e case vacanza. Prepariamo la bozza, tu la rileggi, la correggi se serve e la pubblichi.",
-        en: "For hotels, B&Bs, campsites and holiday homes. We prepare the draft, you read it, fix it if needed and publish it.",
-        es: "Para hoteles, B&B, campings y casas de vacaciones. Preparamos el borrador, tú lo lees, lo corriges si hace falta y lo publicas.",
-        fr: "Pour les hôtels, chambres d'hôtes, campings et locations de vacances. Nous préparons le brouillon, vous le relisez, le corrigez si besoin et le publiez.",
+        it: "Per hotel, B&B, campeggi e case vacanza. Colleghi Google, noi prepariamo le bozze, tu le rileggi e le pubblichi.",
+        en: "For hotels, B&Bs, campsites and holiday homes. You connect Google, we prepare the drafts, you read them and publish.",
+        es: "Para hoteles, B&B, campings y casas de vacaciones. Conectas Google, preparamos los borradores, tú los revisas y los publicas.",
+        fr: "Pour les hôtels, chambres d'hôtes, campings et locations de vacances. Vous connectez Google, nous préparons les brouillons, vous les relisez et les publiez.",
       },
       note: {
         it: "14 giorni con le funzioni Premium e 10 bozze, senza carta. Poi puoi restare gratis sul piano Free.",
@@ -2042,7 +2042,7 @@ export const landing = {
       draftLabel: { it: "Bozza scritta con AI", en: "Draft written with AI", es: "Borrador escrito con IA", fr: "Brouillon écrit avec l'IA" },
       copy: { it: "Copia risposta", en: "Copy reply", es: "Copiar respuesta", fr: "Copier la réponse" },
       copied: { it: "Risposta copiata", en: "Reply copied", es: "Respuesta copiada", fr: "Réponse copiée" },
-      copyNote: { it: "Poi la incolli tu sulla piattaforma.", en: "Then you paste it on the platform.", es: "Después la pegas tú en la plataforma.", fr: "Ensuite, vous la collez sur la plateforme." },
+      copyNote: { it: "Poi la incolli tu su Google.", en: "Then you paste it on Google.", es: "Después la pegas tú en Google.", fr: "Ensuite, vous la collez sur Google." },
       styles: [
         {
           id: "friendly",
@@ -2093,31 +2093,35 @@ export const landing = {
         path: "/prezzi",
       },
     },
-    // Piattaforme: unico elenco del sito, per toglierne o aggiungerne una basta
-    // questa lista. Solo i nomi, tutti nello stesso carattere, senza loghi
-    // (linee guida sui marchi delle piattaforme). In arrivo: mai mostrate come disponibili (Codice del
-    // Consumo, artt. 21-22), sempre dietro "In arrivo", senza date.
+    // Piattaforme: le schede nuove sono solo di Google (Stellar 0.65.0,
+    // 2026-12-26). Le altre non vanno mai mostrate come disponibili (Codice del
+    // Consumo, artt. 21-22). Nome in solo testo, senza logo. Se cambia, qui, nei
+    // passi, nei prezzi, nelle FAQ e nelle schermate.
     platforms: {
-      title: { it: "Le tue recensioni in un posto solo", en: "Your reviews in one place", es: "Tus reseñas en un solo lugar", fr: "Vos avis au même endroit" },
-      today: ["Google", "Booking.com", "Tripadvisor", "Expedia", "Hotels.com", "Vrbo"],
-      coming: { it: "In arrivo: Airbnb.", en: "Coming soon: Airbnb.", es: "Próximamente: Airbnb.", fr: "Bientôt : Airbnb." },
+      title: { it: "Funziona con le recensioni Google", en: "Works with Google reviews", es: "Funciona con las reseñas de Google", fr: "Fonctionne avec les avis Google" },
+      body: {
+        it: "Colleghi il tuo account e le recensioni arrivano dall'interfaccia ufficiale di Google.",
+        en: "Connect your account and your reviews come through Google's official interface.",
+        es: "Conectas tu cuenta y las reseñas llegan a través de la interfaz oficial de Google.",
+        fr: "Vous connectez votre compte et les avis arrivent par l'interface officielle de Google.",
+      },
       disclaimer: {
-        it: "Se colleghi il tuo account Google, le recensioni arrivano dalla sua interfaccia ufficiale. Negli altri casi Stellar legge le pagine pubbliche della tua struttura: è un servizio indipendente, non affiliato né autorizzato dalle piattaforme, e la lettura può interrompersi o essere sospesa. Tutti i marchi appartengono ai rispettivi titolari.",
-        en: "If you connect your Google account, reviews come through its official interface. In all other cases, Stellar reads your property's public pages: it is an independent service, not affiliated with or authorised by the platforms, and reading may stop or be suspended. All trademarks belong to their respective owners.",
-        es: "Si conectas tu cuenta de Google, las reseñas llegan a través de su interfaz oficial. En los demás casos, Stellar lee las páginas públicas de tu alojamiento: es un servicio independiente, no afiliado a las plataformas ni autorizado por ellas, y la lectura puede interrumpirse o suspenderse. Todas las marcas pertenecen a sus respectivos titulares.",
-        fr: "Si vous connectez votre compte Google, les avis arrivent par son interface officielle. Dans les autres cas, Stellar lit les pages publiques de votre établissement : c'est un service indépendant, ni affilié aux plateformes ni autorisé par elles, et la lecture peut s'interrompre ou être suspendue. Toutes les marques appartiennent à leurs titulaires respectifs.",
+        it: "Stellar Reviews è un servizio indipendente, non affiliato a Google. Google è un marchio di Google LLC.",
+        en: "Stellar Reviews is an independent service, not affiliated with Google. Google is a trademark of Google LLC.",
+        es: "Stellar Reviews es un servicio independiente, no afiliado a Google. Google es una marca de Google LLC.",
+        fr: "Stellar Reviews est un service indépendant, non affilié à Google. Google est une marque de Google LLC.",
       },
     },
     how: {
       title: { it: "Dalla recensione alla risposta", en: "From review to reply", es: "De la reseña a la respuesta", fr: "De l'avis à la réponse" },
       steps: [
         {
-          title: { it: "Collega la tua scheda", en: "Connect your listing", es: "Conecta tu ficha", fr: "Connectez votre fiche" },
+          title: { it: "Collega Google", en: "Connect Google", es: "Conecta Google", fr: "Connectez Google" },
           body: {
-            it: "Per Google accedi con il tuo account, per le altre incolli il link della scheda. Una piattaforma basta per cominciare.",
-            en: "For Google, sign in with your account. For the others, paste the link to your listing. One platform is enough to start.",
-            es: "Para Google, accede con tu cuenta. Para las demás, pega el enlace de tu ficha. Con una plataforma basta para empezar.",
-            fr: "Pour Google, connectez-vous avec votre compte. Pour les autres, collez le lien de votre fiche. Une plateforme suffit pour commencer.",
+            it: "Accedi con il tuo account Google e scegli la scheda della tua struttura.",
+            en: "Sign in with your Google account and choose your property's listing.",
+            es: "Accede con tu cuenta de Google y elige la ficha de tu alojamiento.",
+            fr: "Connectez-vous avec votre compte Google et choisissez la fiche de votre établissement.",
           },
         },
         {
@@ -2132,66 +2136,66 @@ export const landing = {
         {
           title: { it: "Rileggi e pubblica", en: "Read it and publish", es: "Revisa y publica", fr: "Relisez et publiez" },
           body: {
-            it: "Copi la risposta e la incolli sulla piattaforma. Se colleghi Google, in prova e con i piani a pagamento la pubblichi dall'app.",
-            en: "Copy the reply and paste it on the platform. If you connect Google, you can publish it from the app during the trial and on paid plans.",
-            es: "Copias la respuesta y la pegas en la plataforma. Si conectas Google, la publicas desde la app durante la prueba y con los planes de pago.",
-            fr: "Copiez la réponse et collez-la sur la plateforme. Si vous connectez Google, vous la publiez depuis l'application pendant l'essai et avec les offres payantes.",
+            it: "Durante la prova e con i piani a pagamento la pubblichi su Google dall'app. Con il Free la copi e la incolli.",
+            en: "During the trial and on paid plans, you publish it to Google from the app. On Free, you copy and paste it.",
+            es: "Durante la prueba y con los planes de pago la publicas en Google desde la app. Con el Free, la copias y la pegas.",
+            fr: "Pendant l'essai et avec les offres payantes, vous la publiez sur Google depuis l'application. Avec Free, vous la copiez et la collez.",
           },
         },
       ] satisfies { title: Localized; body: Localized }[],
     },
     // Schermate reali della demo pubblica (dati di esempio), una per lingua:
-    // l'interfaccia è nei pixel. Rifatte il 2026-12-24
-    // sulla 0.63.0, senza menu laterale e con i loghi delle piattaforme nascosti. Una
-    // piattaforma in arrivo non deve mai sembrare già disponibile negli scatti.
+    // l'interfaccia è nei pixel. Rifatte il 2026-12-26
+    // sulla 0.66.0 con il filtro Google, senza menu laterale e con il logo nascosto:
+    // una piattaforma chiusa non deve mai sembrare disponibile negli scatti.
     screens: {
       desktop: {
         src: {
-          it: "/products/stellar-reviews/inbox-it.webp",
-          en: "/products/stellar-reviews/inbox-en.webp",
-          es: "/products/stellar-reviews/inbox-es.webp",
-          fr: "/products/stellar-reviews/inbox-fr.webp",
+          it: "/products/stellar-reviews/google-inbox-it.webp",
+          en: "/products/stellar-reviews/google-inbox-en.webp",
+          es: "/products/stellar-reviews/google-inbox-es.webp",
+          fr: "/products/stellar-reviews/google-inbox-fr.webp",
         },
         alt: {
-          it: "Stellar Reviews su computer. A sinistra la coda delle recensioni, a destra una recensione di Tripadvisor con la bozza di risposta dell’AI e le azioni di revisione.",
-          en: "Stellar Reviews on a computer. The review queue is on the left, and a Tripadvisor review with an AI draft and review actions is on the right.",
-          es: "Stellar Reviews en un ordenador. A la izquierda, la lista de reseñas y, a la derecha, una reseña de Tripadvisor con el borrador de la IA y las acciones para revisarlo.",
-          fr: "Stellar Reviews sur un ordinateur. À gauche, la file des avis et, à droite, un avis Tripadvisor avec le brouillon et les actions de révision.",
+          it: "Stellar Reviews su computer. A sinistra la coda delle recensioni, a destra una recensione di Google con la bozza di risposta dell’AI e le azioni di revisione.",
+          en: "Stellar Reviews on a computer. The review queue is on the left, and a Google review with an AI draft and review actions is on the right.",
+          es: "Stellar Reviews en un ordenador. A la izquierda, la lista de reseñas y, a la derecha, una reseña de Google con el borrador de la IA y las acciones para revisarlo.",
+          fr: "Stellar Reviews sur un ordinateur. À gauche, la file des avis et, à droite, un avis Google avec le brouillon et les actions de révision.",
         },
       },
       mobile: {
         src: {
-          it: "/products/stellar-reviews/demo-mobile-it.webp",
-          en: "/products/stellar-reviews/demo-mobile-en.webp",
-          es: "/products/stellar-reviews/demo-mobile-es.webp",
-          fr: "/products/stellar-reviews/demo-mobile-fr.webp",
+          it: "/products/stellar-reviews/google-mobile-it.webp",
+          en: "/products/stellar-reviews/google-mobile-en.webp",
+          es: "/products/stellar-reviews/google-mobile-es.webp",
+          fr: "/products/stellar-reviews/google-mobile-fr.webp",
         },
         alt: {
-          it: "Stellar Reviews su telefono. Una recensione di Tripadvisor e la bozza di risposta dell’AI, da rileggere prima di pubblicare.",
-          en: "Stellar Reviews on a phone. A Tripadvisor review with an AI-drafted reply to read before publishing.",
-          es: "Stellar Reviews en un móvil. Una reseña de Tripadvisor y el borrador de la IA para revisar antes de publicar.",
-          fr: "Stellar Reviews sur un téléphone. Un avis Tripadvisor et le brouillon de réponse à relire avant publication.",
+          it: "Stellar Reviews su telefono. Una recensione di Google e la bozza di risposta dell’AI, da rileggere prima di pubblicare.",
+          en: "Stellar Reviews on a phone. A Google review with an AI-drafted reply to read before publishing.",
+          es: "Stellar Reviews en un móvil. Una reseña de Google y el borrador de la IA para revisar antes de publicar.",
+          fr: "Stellar Reviews sur un téléphone. Un avis Google et le brouillon de réponse à relire avant publication.",
         },
       },
       queue: {
         src: {
-          it: "/products/stellar-reviews/queue-it.webp",
-          en: "/products/stellar-reviews/queue-en.webp",
-          es: "/products/stellar-reviews/queue-es.webp",
-          fr: "/products/stellar-reviews/queue-fr.webp",
+          it: "/products/stellar-reviews/google-queue-it.webp",
+          en: "/products/stellar-reviews/google-queue-en.webp",
+          es: "/products/stellar-reviews/google-queue-es.webp",
+          fr: "/products/stellar-reviews/google-queue-fr.webp",
         },
         alt: {
-          it: "La coda «Da rivedere con cura»: cinque recensioni negative, con voto, struttura e data.",
-          en: "The queue of reviews to check with care: five negative reviews, with rating, property and date.",
-          es: "La cola de reseñas que revisar con cuidado: cinco reseñas negativas, con nota, alojamiento y fecha.",
-          fr: "La file des avis à relire avec soin : cinq avis négatifs, avec note, établissement et date.",
+          it: "La coda delle recensioni: in cima due negative da rivedere con cura, sotto le altre, con voto, struttura e data.",
+          en: "The review queue: two negative reviews to check with care at the top, the others below, with rating, property and date.",
+          es: "La cola de reseñas: arriba, dos negativas que revisar con cuidado; debajo, las demás, con nota, alojamiento y fecha.",
+          fr: "La file des avis : en haut, deux avis négatifs à traiter avec soin, en dessous les autres, avec note, établissement et date.",
         },
       },
       caption: {
-        it: "Schermata della demo pubblica, con dati di esempio e senza i loghi delle piattaforme.",
-        en: "Screenshot of the public demo, with sample data and without the platform logos.",
-        es: "Captura de la demo pública, con datos de ejemplo y sin los logotipos de las plataformas.",
-        fr: "Capture de la démo publique, avec des données d'exemple et sans les logos des plateformes.",
+        it: "Schermata della demo pubblica, con dati di esempio e senza il logo di Google.",
+        en: "Screenshot of the public demo, with sample data and without the Google logo.",
+        es: "Captura de la demo pública, con datos de ejemplo y sin el logotipo de Google.",
+        fr: "Capture de la démo publique, avec des données d'exemple et sans le logo de Google.",
       },
     },
     negative: {
@@ -2275,19 +2279,19 @@ export const landing = {
       free: {
         price: { it: "Gratis", en: "Free", es: "Gratis", fr: "Gratuit" },
         body: {
-          it: "3 risposte al mese, una piattaforma a scelta, lettura delle recensioni ogni 7 giorni. Per sempre.",
-          en: "3 replies a month, one platform of your choice, reviews read every 7 days. Forever.",
-          es: "3 respuestas al mes, una plataforma a elegir, lectura de las reseñas cada 7 días. Para siempre.",
-          fr: "3 réponses par mois, une plateforme au choix, lecture des avis tous les 7 jours. Pour toujours.",
+          it: "3 risposte al mese, una scheda Google, lettura delle recensioni ogni 7 giorni. Per sempre.",
+          en: "3 replies a month, one Google listing, reviews read every 7 days. Forever.",
+          es: "3 respuestas al mes, una ficha de Google, lectura de las reseñas cada 7 días. Para siempre.",
+          fr: "3 réponses par mois, une fiche Google, lecture des avis tous les 7 jours. Pour toujours.",
         },
       },
       paid: {
         price: { it: "Da 24 € al mese", en: "From €24 a month", es: "Desde 24 € al mes", fr: "À partir de 24 € par mois" },
         body: {
-          it: "IVA inclusa. 30 risposte al mese, più piattaforme e le recensioni arretrate. Disdici dall'app quando vuoi.",
-          en: "VAT included. 30 replies a month, several platforms and your review backlog. Cancel from the app whenever you like.",
-          es: "IVA incluido. 30 respuestas al mes, varias plataformas y las reseñas atrasadas. Cancela desde la app cuando quieras.",
-          fr: "TVA incluse. 30 réponses par mois, plusieurs plateformes et les avis en retard. Résiliez depuis l'application quand vous voulez.",
+          it: "IVA inclusa. 30 risposte al mese, lettura ogni giorno e le recensioni arretrate. Disdici dall'app quando vuoi.",
+          en: "VAT included. 30 replies a month, reviews read every day and your review backlog. Cancel from the app whenever you like.",
+          es: "IVA incluido. 30 respuestas al mes, lectura diaria y las reseñas atrasadas. Cancela desde la app cuando quieras.",
+          fr: "TVA incluse. 30 réponses par mois, lecture quotidienne et les avis en retard. Résiliez depuis l'application quand vous voulez.",
         },
       },
       trial: {
@@ -2358,12 +2362,12 @@ export const landing = {
         },
       },
       {
-        q: { it: "Usi un'altra piattaforma?", en: "Do you use another platform?", es: "¿Usas otra plataforma?", fr: "Vous utilisez une autre plateforme ?" },
+        q: { it: "E Booking.com, Tripadvisor o Airbnb?", en: "What about Booking.com, Tripadvisor or Airbnb?", es: "¿Y Booking.com, Tripadvisor o Airbnb?", fr: "Et Booking.com, Tripadvisor ou Airbnb ?" },
         a: {
-          it: "Scrivici quale: ci aiuta a decidere le prossime. Airbnb è in arrivo e non è compresa nei piani finché non è disponibile.",
-          en: "Tell us which one: it helps us decide what comes next. Airbnb is coming and is not included in the plans until it is available.",
-          es: "Escríbenos cuál: nos ayuda a decidir las próximas. Airbnb llegará y no está incluida en los planes hasta que esté disponible.",
-          fr: "Dites-nous laquelle : cela nous aide à choisir les prochaines. Airbnb arrive et n'est pas incluse dans les offres tant qu'elle n'est pas disponible.",
+          it: "Per ora no: si collegano solo schede Google. Se ti serve un'altra piattaforma scrivici quale, ci aiuta a decidere le prossime.",
+          en: "Not for now: you can only connect Google listings. If you need another platform, tell us which one: it helps us decide what comes next.",
+          es: "Por ahora no: solo se conectan fichas de Google. Si necesitas otra plataforma, escríbenos cuál: nos ayuda a decidir las próximas.",
+          fr: "Pas pour l'instant : seules les fiches Google peuvent être connectées. S'il vous faut une autre plateforme, dites-nous laquelle : cela nous aide à choisir les prochaines.",
         },
         link: { label: { it: "stellar@flylabs.ai", en: "stellar@flylabs.ai", es: "stellar@flylabs.ai", fr: "stellar@flylabs.ai" }, href: "mailto:stellar@flylabs.ai?subject=Stellar%20Reviews" },
       },
@@ -2371,10 +2375,10 @@ export const landing = {
     closing: {
       title: { it: "Guarda cosa scriveremmo per te", en: "See what we would write for you", es: "Mira lo que escribiríamos por ti", fr: "Découvrez ce que nous écririons pour vous" },
       body: {
-        it: "Ti iscrivi con la tua email, colleghi la scheda e trovi una prima bozza su una tua recensione vera. Senza carta.",
-        en: "Sign up with your email, connect your listing and find a first draft on one of your real reviews. No card needed.",
-        es: "Te registras con tu email, conectas la ficha y encuentras un primer borrador sobre una reseña tuya de verdad. Sin tarjeta.",
-        fr: "Inscrivez-vous avec votre e-mail, connectez votre fiche et découvrez un premier brouillon sur l'un de vos vrais avis. Sans carte.",
+        it: "Ti iscrivi con la tua email, colleghi Google e trovi una prima bozza su una tua recensione vera. Senza carta.",
+        en: "Sign up with your email, connect Google and find a first draft on one of your real reviews. No card needed.",
+        es: "Te registras con tu email, conectas Google y encuentras un primer borrador sobre una reseña tuya de verdad. Sin tarjeta.",
+        fr: "Inscrivez-vous avec votre e-mail, connectez Google et découvrez un premier brouillon sur l'un de vos vrais avis. Sans carte.",
       },
       custom: {
         it: "Gestisci un gruppo o una catena? Lo mettiamo in piedi con te, a partire da un audit gratuito delle recensioni.",

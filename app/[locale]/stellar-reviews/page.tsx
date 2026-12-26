@@ -137,16 +137,9 @@ export default async function StellarReviewsPage({
 
       <section id="platforms" className="border-b border-line bg-white py-10 md:py-12">
         <div className="mx-auto max-w-[1120px] px-6">
-          <h2 className="text-balance text-[15px] font-medium text-muted">{platforms.title[lang]}</h2>
-          <ul className="mt-4 grid grid-cols-2 gap-x-6 gap-y-4 sm:grid-cols-3 lg:flex lg:justify-between">
-            {platforms.today.map((name) => (
-              <li key={name} className="font-display text-xl font-semibold text-ink/75">
-                {name}
-              </li>
-            ))}
-          </ul>
-          <p className="mt-6 max-w-[88ch] text-[15px] leading-relaxed text-ink/80">{platforms.disclaimer[lang]}</p>
-          <p className="mt-3 text-[13px] text-muted">{platforms.coming[lang]}</p>
+          <h2 className="text-balance font-display text-2xl font-semibold">{platforms.title[lang]}</h2>
+          <p className="mt-3 max-w-[65ch] text-lg leading-relaxed text-ink/80">{platforms.body[lang]}</p>
+          <p className="mt-3 max-w-[90ch] text-[13px] leading-relaxed text-muted">{platforms.disclaimer[lang]}</p>
         </div>
       </section>
 
@@ -215,7 +208,7 @@ export default async function StellarReviewsPage({
               src={screens.queue.src[lang]}
               alt={screens.queue.alt[lang]}
               width={652}
-              height={912}
+              height={800}
               sizes="(min-width: 1024px) 460px, 400px"
               className="h-auto w-full"
             />
