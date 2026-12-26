@@ -62,7 +62,7 @@ Chiedi (o ricava dal contesto) quale progetto del brain trasformare
 
 ### 2. Anonimizza (parte critica)
 - Usa `anonymize` e `public_name` dal frontmatter. Se `anonymize: true`, l'identità sul
-  sito è **`public_name`** (es. "struttura ricettiva in Sardegna"), mai il nome vero.
+  sito è **`public_name`** (es. "struttura ricettiva"), mai il nome vero.
 - Rimuovi ogni dettaglio identificante: nome azienda, referente, città esatta, URL,
   numeri che identificano il cliente. Generalizza (settore, regione).
 - **Non copiare mai** la sezione *Commerciale (interno)* né importi/margini/costi.
