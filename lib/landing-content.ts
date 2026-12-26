@@ -2255,22 +2255,6 @@ export const landing = {
         },
       },
     ] satisfies { icon: string; title: Localized; body: Localized }[],
-    // Il caso è il progetto su misura da cui è nato il prodotto, non un
-    // cliente della web app: il numero (dal documento Sanity del caso) va
-    // sempre insieme a questa precisazione.
-    origin: {
-      value: "1000+",
-      valueLabel: { it: "recensioni analizzate", en: "reviews analysed", es: "reseñas analizadas", fr: "avis analysés" },
-      title: { it: "Nato in una struttura ricettiva in Sardegna", en: "Born at a holiday property in Sardinia", es: "Nacido en un alojamiento turístico de Cerdeña", fr: "Né dans un hébergement touristique en Sardaigne" },
-      body: {
-        it: "Prima di diventare un'app, era un progetto su misura per chi rispondeva a mano, in più lingue, su tre piattaforme.",
-        en: "Before it became an app, it was a custom project for a team replying by hand, in several languages, on three platforms.",
-        es: "Antes de ser una app, era un proyecto a medida para un equipo que respondía a mano, en varios idiomas y en tres plataformas.",
-        fr: "Avant de devenir une application, c'était un projet sur mesure pour une équipe qui répondait à la main, en plusieurs langues, sur trois plateformes.",
-      },
-      link: { it: "Leggi com'è andata", en: "Read how it went", es: "Lee cómo fue", fr: "Lire l'histoire du projet" },
-      href: "/work/ai-review-replies",
-    },
     // Una sola fonte per i prezzi (decisione 2026-10-10): qui solo il piano
     // gratuito con i suoi limiti e il "da", senza tabella. Il resto sta sulla
     // pagina prezzi dell'app (verificata il 2026-12-23).

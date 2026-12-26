@@ -59,7 +59,6 @@ export default async function StellarReviewsPage({
     negative,
     featuresTitle,
     features,
-    origin,
     pricing,
     faqTitle,
     faq,
@@ -235,26 +234,6 @@ export default async function StellarReviewsPage({
             ))}
           </ul>
 
-          <Reveal className="mt-16 grid items-center gap-x-14 gap-y-6 border-t border-line pt-12 md:mt-20 md:grid-cols-[auto_1fr]">
-            <p>
-              <span className="block font-display text-6xl font-semibold leading-none text-accent md:text-7xl">
-                {origin.value}
-              </span>
-              <span className="mt-2 block text-[15px] text-muted">{origin.valueLabel[lang]}</span>
-            </p>
-            <div>
-              <h2 className="text-balance font-display text-2xl font-semibold leading-snug">{origin.title[lang]}</h2>
-              <p className="mt-2 max-w-[56ch] text-[15px] leading-relaxed text-muted">
-                {origin.body[lang]}
-              </p>
-              <Link
-                href={`/${lang}${origin.href}`}
-                className="mt-2 inline-block py-2 text-[15px] font-semibold text-accent underline-offset-4 hover:underline"
-              >
-                <WithArrow>{origin.link[lang]}</WithArrow>
-              </Link>
-            </div>
-          </Reveal>
         </div>
       </section>
 
