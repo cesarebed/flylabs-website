@@ -71,7 +71,9 @@ export type ConversionEvent =
   | "generate_lead" // form contatti inviato con successo
   | "book_call_click" // click su un link di prenotazione (TidyCal)
   | "chatbot_open" // apertura dell'assistente AI
-  | "case_open"; // click verso la pagina di un caso studio
+  | "case_open" // click verso la pagina di un caso studio
+  | "stellar_click" // click verso la web app di Stellar Reviews
+  | "stellar_style_try"; // cambio di stile nel pannello dell'hero di Stellar
 
 export function trackEvent(
   name: ConversionEvent,

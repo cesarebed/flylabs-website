@@ -6,6 +6,8 @@ import { trackEvent } from "@/lib/google-analytics";
 // Un solo listener delegato per i click che contano nel funnel, così i link
 // restano nei Server Component e non serve un handler su ognuno:
 // - prenotazione: ogni link verso TidyCal (bookingUrl di siteSettings);
+// - Stellar Reviews: ogni link verso la web app, con la pagina di arrivo
+//   (/demo, /iscrizione, /prezzi);
 // - caso studio: ogni link interno verso /<lang>/work/<slug>.
 // `placement` dice da dove è partito il click: la <section> con id più vicina
 // (hero, cta, lavori...) oppure header/footer.
@@ -26,6 +28,10 @@ export function TrackClicks() {
       const placement = placementOf(link);
       if (url.hostname.endsWith("tidycal.com")) {
         trackEvent("book_call_click", { placement });
+        return;
+      }
+      if (url.hostname === "stellar.flylabs.ai") {
+        trackEvent("stellar_click", { destination: url.pathname, placement });
         return;
       }
       const match = url.origin === window.location.origin && url.pathname.match(CASE_PATH);

@@ -1,8 +1,10 @@
 import { type NextRequest, NextResponse } from "next/server";
-import { defaultLocale, isLocale, type Locale } from "@/lib/i18n";
+import { defaultLocale, isLocale, type Locale } from "./lib/i18n";
 
-// La root "/" non ha una pagina (il root layout vive sotto [locale]): qui si
-// sceglie la lingua dal browser. Tra le lingue che il sito supporta vince
+// La root "/" e gli indirizzi scritti senza lingua (/stellar-reviews invece di
+// /it/stellar-reviews, come si leggono in un messaggio o su un biglietto) non
+// hanno una pagina (il root layout vive sotto [locale]): qui si sceglie la
+// lingua dal browser. Tra le lingue che il sito supporta vince
 // quella con la preferenza più alta in Accept-Language; se nessuna è
 // supportata (o l'header manca) si va sulla lingua di default.
 function preferredLocale(acceptLanguage: string | null): Locale {
@@ -28,7 +30,9 @@ function preferredLocale(acceptLanguage: string | null): Locale {
 
 export function proxy(request: NextRequest) {
   const url = request.nextUrl.clone();
-  url.pathname = `/${preferredLocale(request.headers.get("accept-language"))}`;
+  const locale = preferredLocale(request.headers.get("accept-language"));
+  const { pathname } = request.nextUrl;
+  url.pathname = pathname === "/" ? `/${locale}` : `/${locale}${pathname}`;
   // 307: temporaneo, il browser non lo memorizza (la lingua può cambiare).
   // La query string (es. UTM) resta nell'URL clonato.
   const response = NextResponse.redirect(url, 307);
@@ -37,6 +41,20 @@ export function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // Solo la root: il resto del sito (pagine, /studio, /api/*) non passa di qui.
-  matcher: "/",
+  // La root e le pagine pubbliche senza lingua, elencate una per una: il resto
+  // (pagine con la lingua, /studio, /api/*, i file di /products/*) non passa di
+  // qui. /products solo esatto, perché sotto ci sono immagini e video.
+  matcher: [
+    "/",
+    "/stellar-reviews",
+    "/gpt-chatbot",
+    "/wegrocery",
+    "/products",
+    "/services",
+    "/stack",
+    "/work/:path*",
+    "/privacy",
+    "/cookie-policy",
+    "/terms",
+  ],
 };
