@@ -206,7 +206,7 @@ export const landing = {
           id: "recensioni",
           tab: { it: "Recensioni", en: "Reviews", es: "Reseñas", fr: "Avis" },
           caseHref: "/work/ai-review-replies",
-          sector: { it: "Struttura ricettiva · Sardegna", en: "Hospitality · Sardinia", es: "Alojamiento turístico · Cerdeña", fr: "Hébergement touristique · Sardaigne" },
+          sector: { it: "Struttura ricettiva", en: "Hospitality", es: "Alojamiento turístico", fr: "Hébergement touristique" },
           flow: { it: "Risposte alle recensioni", en: "Review replies", es: "Respuestas a las reseñas", fr: "Réponses aux avis" },
           flowMeta: { it: "bozze di oggi", en: "today's drafts", es: "borradores de hoy", fr: "brouillons du jour" },
           langChip: { it: "IT", en: "EN", es: "ES", fr: "FR" },
@@ -602,10 +602,10 @@ export const landing = {
           },
           {
             label: {
-              it: "Caso: struttura ricettiva, Sardegna",
-              en: "Case: hospitality, Sardinia",
-              es: "Caso: alojamiento turístico, Cerdeña",
-              fr: "Cas : hébergement touristique, Sardaigne",
+              it: "Caso: struttura ricettiva",
+              en: "Case: hospitality",
+              es: "Caso: alojamiento turístico",
+              fr: "Cas : hébergement touristique",
             },
             href: "/work/ai-review-replies",
           },

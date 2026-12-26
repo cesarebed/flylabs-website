@@ -14,10 +14,10 @@
   },
   "sector": {
     "_type": "localeString",
-    "it": "Struttura ricettiva · Sardegna",
-    "en": "Hospitality · Sardinia",
-    "es": "Alojamiento turístico · Cerdeña",
-    "fr": "Hébergement touristique · Sardaigne"
+    "it": "Struttura ricettiva",
+    "en": "Hospitality",
+    "es": "Alojamiento turístico",
+    "fr": "Hébergement touristique"
   },
   "problem": {
     "_type": "localeText",
