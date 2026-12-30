@@ -1,7 +1,7 @@
 # PLAN.md — Roadmap e task in corso
 
 Documento vivo per coordinare il lavoro tra **Cesare** e **Federico** (e i rispettivi agenti).
-Regole d'uso in fondo al file. Ultimo aggiornamento: 2026-12-26 (Federico - pagina Stellar Reviews per il lancio).
+Regole d'uso in fondo al file. Ultimo aggiornamento: 2026-12-30 (Federico - pagina WeGrocery per il lancio).
 
 ---
 
@@ -64,8 +64,11 @@ Regole d'uso in fondo al file. Ultimo aggiornamento: 2026-12-26 (Federico - pagi
 | 38 | Revisione del marchio FlyLabs.ai su sito, condivisione e icone | Federico (Codex) | [PR #104](https://github.com/cesarebed/flylabs-website/pull/104) | ✅ |
 | 39 | Nuovo marchio GPT Chatbot su FlyLabs, con immagini social in IT/EN/ES/FR | Federico (Codex) | [PR #105](https://github.com/cesarebed/flylabs-website/pull/105) | ✅ |
 | 40 | Pagina Stellar Reviews per il lancio: esempio interattivo in apertura, limiti e prezzi in chiaro, clic verso l'app misurati, redirect degli indirizzi senza lingua | Federico (Claude) | `claude/project-thread-rebocs`, [PR #106](https://github.com/cesarebed/flylabs-website/pull/106) | ✅ mergiata (2026-12-26) |
+| 41 | Pagina WeGrocery per il lancio: demo e codice in apertura, tre passi, come averla, prezzi, prova gratuita e domande frequenti nelle quattro lingue; caso studio corretto (quattro lingue, aggiornamenti un gruppo alla volta) | Federico (Claude) | `claude/project-thread-6nv2vi`, [PR #108](https://github.com/cesarebed/flylabs-website/pull/108) | ✅ mergiata (2026-12-30) |
 
 ## Decisioni prese
+
+- **Pagina WeGrocery (2026-12-30, testi approvati da Federico)**: prezzi "da" in chiaro e offerta su misura, nessuna sezione su chi c'è dietro. La demo italiana è `wegrocery-demo-it.flylabs.ai`, le altre lingue aprono `wegrocery-demo.flylabs.ai`. Tolti aggiornamento a tutti insieme, controllo notturno e backup dall'elenco delle funzioni: non valgono per ogni gruppo.
 
 - **Pagina Stellar Reviews (2026-12-23)**: azione principale "Inizia gratis" (`/iscrizione`), seconda la demo; `/prova` non è linkata. Dal 2026-12-26 le schede nuove di Stellar sono solo di Google: la pagina presenta solo Google, in testo e senza logo, con nota di non affiliazione; le altre piattaforme compaiono solo nelle FAQ, come non disponibili. Limiti del Free e prezzo di partenza in chiaro, il resto sulla pagina prezzi dell'app. Il video dimostrativo esce dalla pagina, sostituito dall'esempio con tre stili; i file restano in `public/`. La pagina non rimanda più al caso studio (Federico, 2026-12-26).
 
