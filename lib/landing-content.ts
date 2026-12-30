@@ -2748,12 +2748,9 @@ export const landing = {
       after: { it: " quante famiglie siete, ogni quanto ordinate e che strumenti usate.", en: " with how many households you are, how often you order and which tools you use.", es: " cuántas familias sois, cada cuánto pedís y qué herramientas usáis.", fr: " combien de familles vous êtes, à quelle fréquence vous commandez et quels outils vous utilisez." },
     },
     caseLink: {
-      label: {
-        it: "Caso reale: un gruppo d'acquisto a Milano →",
-        en: "Real case: a buying club in Milan →",
-        es: "Caso real: un grupo de compra en Milán →",
-        fr: "Cas réel : un groupement d'achat à Milan →",
-      },
+      label: { it: "Leggi il caso reale →", en: "Read the real case →", es: "Lee el caso real →", fr: "Lire le cas réel →" },
+      href: "/work/wegrocery-group-orders",
+    },
       href: "/work/wegrocery-group-orders",
     },
     back: { it: "← Tutti i prodotti", en: "← All products", es: "← Todos los productos", fr: "← Tous les produits" },
