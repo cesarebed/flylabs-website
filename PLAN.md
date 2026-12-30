@@ -65,6 +65,7 @@ Regole d'uso in fondo al file. Ultimo aggiornamento: 2026-12-30 (Federico - pagi
 | 39 | Nuovo marchio GPT Chatbot su FlyLabs, con immagini social in IT/EN/ES/FR | Federico (Codex) | [PR #105](https://github.com/cesarebed/flylabs-website/pull/105) | ✅ |
 | 40 | Pagina Stellar Reviews per il lancio: esempio interattivo in apertura, limiti e prezzi in chiaro, clic verso l'app misurati, redirect degli indirizzi senza lingua | Federico (Claude) | `claude/project-thread-rebocs`, [PR #106](https://github.com/cesarebed/flylabs-website/pull/106) | ✅ mergiata (2026-12-26) |
 | 41 | Pagina WeGrocery per il lancio: demo e codice in apertura, tre passi, come averla, prezzi, prova gratuita e domande frequenti nelle quattro lingue; caso studio corretto (quattro lingue, aggiornamenti un gruppo alla volta) | Federico (Claude) | `claude/project-thread-6nv2vi`, [PR #108](https://github.com/cesarebed/flylabs-website/pull/108) | ✅ mergiata (2026-12-30) |
+| 42 | Header su tablet: il menu a comparsa vale fino a 1023px, così in nessuna lingua i bottoni escono dallo schermo | Federico (Claude) | `claude/project-thread-6nv2vi` | ✅ mergiata (2026-12-30) |
 
 ## Decisioni prese
 
