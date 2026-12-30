@@ -16,7 +16,8 @@ import { Logo } from "./logo";
  * — su mobile addirittura senza alcun link. Ora è un unico componente,
  * montato in ogni pagina, che porta alle pagine reali del sito (le stesse
  * di `footer.nav`: Home/Lavori/Servizi/Stack) e diventa un menu a comparsa
- * sotto `md`.
+ * sotto `lg`: con le etichette spagnole e francesi la riga completa non sta
+ * in un tablet verticale (a 768px usciva di 134px).
  *
  * Si restringe leggermente scrollando (altezza, ombra, opacità dello
  * sfondo), legata a `useScroll` — mai `window.addEventListener('scroll')`
@@ -142,7 +143,7 @@ export function Nav({
 
         <nav
           aria-label={navLabel}
-          className="hidden items-center gap-8 text-sm font-medium text-ink/70 md:flex"
+          className="hidden items-center gap-4 text-sm font-medium text-ink/70 lg:flex xl:gap-8"
         >
           {pages.map((p) => (
             <Link
@@ -156,15 +157,15 @@ export function Nav({
           ))}
         </nav>
 
-        <div className="flex min-w-0 items-center gap-2 md:gap-4">
-          <div className="hidden md:block">
+        <div className="flex min-w-0 items-center gap-2 lg:gap-4">
+          <div className="hidden lg:block">
             <LangToggle lang={lang} />
           </div>
           <Link
             href={ctaLink.href}
             {...ctaLink.external}
             onClick={() => setOpen(false)}
-            className="btn-ink inline-block rounded-lg px-2.5 py-2 text-center text-sm font-semibold max-[349px]:hidden md:whitespace-nowrap md:px-5 md:py-2.5"
+            className="btn-ink inline-block rounded-lg px-2.5 py-2 text-center text-sm font-semibold max-[349px]:hidden md:whitespace-nowrap md:px-5 md:py-2.5 lg:px-3.5 xl:px-5"
           >
             {ctaLink.label}
             {newTab}
@@ -176,7 +177,7 @@ export function Nav({
             aria-expanded={open}
             aria-controls={MENU_ID}
             aria-label={menuLabel}
-            className="-mr-3 flex h-12 w-12 shrink-0 items-center justify-center text-ink md:hidden"
+            className="-mr-3 flex h-12 w-12 shrink-0 items-center justify-center text-ink lg:hidden"
           >
             <MenuGlyph open={open} />
           </button>
@@ -191,7 +192,7 @@ export function Nav({
             animate={reduce ? undefined : { height: "auto", opacity: 1 }}
             exit={reduce ? undefined : { height: 0, opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="overflow-hidden border-t border-line bg-paper md:hidden"
+            className="overflow-hidden border-t border-line bg-paper lg:hidden"
           >
             <nav
               aria-label={navLabel}
