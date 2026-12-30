@@ -2377,24 +2377,24 @@ export const landing = {
   wegroceryProduct: {
     meta: {
       it: {
-        title: "WeGrocery: ordini di gruppo e pagamenti per GAS, open source | flylabs.ai",
+        title: "Gestionale per GAS e gruppi d'acquisto, open source | WeGrocery",
         description:
-          "WeGrocery: la piattaforma open source white-label per i GAS. Ordini di gruppo, saldo prepagato, pagamenti con carta via Stripe e cassa in un'unica app. Provala in demo o attiva il tuo deploy.",
+          "Ordini, pesate e saldi dei soci in un posto solo. Provalo in italiano senza registrarti. Codice libero, prezzi chiari, nessuna commissione nostra.",
       },
       en: {
-        title: "WeGrocery: open-source group orders and payments for buying clubs | flylabs.ai",
+        title: "Open source app for buying groups and food co-ops | WeGrocery",
         description:
-          "WeGrocery: the open-source, white-label platform for buying clubs. Group orders, a prepaid balance, card payments through Stripe and a treasury in one app. Try the demo or activate your own deployment.",
+          "Orders, weighings and member balances in one place. Try the demo without signing up. Open source, no commission from us.",
       },
       es: {
-        title: "WeGrocery: pedidos de grupo y pagos para grupos de compra, open source | flylabs.ai",
+        title: "Aplicación para grupos de consumo, código abierto | WeGrocery",
         description:
-          "WeGrocery: la plataforma open source y white-label para grupos de compra. Pedidos de grupo, saldo prepago, pagos con tarjeta a través de Stripe y caja en una sola app. Pruébala en la demo o activa tu propia instalación.",
+          "Pedidos, pesos y saldos de los socios en un solo lugar. Prueba la demo sin registrarte. Código libre, sin comisiones nuestras.",
       },
       fr: {
-        title: "WeGrocery : commandes groupées et paiements pour groupements d'achat, open source | flylabs.ai",
+        title: "Application pour groupements d'achat, open source | WeGrocery",
         description:
-          "WeGrocery : la plateforme open source en marque blanche pour les groupements d'achat. Commandes groupées, solde prépayé, paiements par carte via Stripe et trésorerie dans une seule application. Essayez la démo ou activez votre propre déploiement.",
+          "Commandes, pesées et soldes des membres au même endroit. Essayez la démo sans inscription. Code libre, aucune commission de notre part.",
       },
     },
     title: { it: "WeGrocery", en: "WeGrocery", es: "WeGrocery", fr: "WeGrocery" },
@@ -2425,23 +2425,87 @@ export const landing = {
         },
       },
     },
-    tagline: {
-      it: "Ordini di gruppo, pagamenti con carta e conti che tornano, senza fogli di calcolo.",
-      en: "Group orders, card payments and accounts that add up, no spreadsheets.",
-      es: "Pedidos de grupo, pagos con tarjeta y cuentas que cuadran, sin hojas de cálculo.",
-      fr: "Commandes groupées, paiements par carte et comptes justes, sans tableur.",
+    hero: {
+      title: { it: "Il gestionale open source per il vostro gruppo d'acquisto", en: "The open source app for your buying group", es: "La aplicación de código abierto para vuestro grupo de consumo", fr: "L'application open source pour votre groupement d'achat" },
+      intro: { it: "Ordini, pesate e saldi dei soci in un posto solo, dal telefono. Il codice è libero e i dati restano vostri.", en: "Orders, weighings and member balances in one place, on your phone. The code is free and your data stays yours.", es: "Pedidos, pesos y saldos de los socios en un solo lugar, desde el móvil. El código es libre y los datos siguen siendo vuestros.", fr: "Commandes, pesées et soldes des membres au même endroit, depuis le téléphone. Le code est libre et vos données restent les vôtres." },
+      note: { it: "Senza registrazione, con dati finti.", en: "No sign-up, sample data only.", es: "Sin registro, con datos ficticios. Demo en inglés.", fr: "Sans inscription, avec des données fictives. Démo en anglais." },
     },
-    problem: {
-      it: "I gruppi d'acquisto solidale coordinano gli ordini condivisi a mano, tra fogli di calcolo, messaggi WhatsApp e bonifici da riconciliare, con errori e tempo perso a ogni ciclo.",
-      en: "Group buying clubs coordinate shared orders by hand, between spreadsheets, WhatsApp threads and bank transfers to reconcile, with mistakes and wasted time on every cycle.",
-      es: "Los grupos de compra coordinan los pedidos compartidos a mano, entre hojas de cálculo, chats de WhatsApp y transferencias que cuadrar, con errores y tiempo perdido en cada ciclo.",
-      fr: "Les groupements d'achat coordonnent les commandes partagées à la main, entre tableurs, fils WhatsApp et virements à rapprocher, avec des erreurs et du temps perdu à chaque cycle.",
+    // La demo italiana è un'istanza a parte; le altre lingue aprono quella inglese.
+    demo: {
+      label: { it: "Prova la demo", en: "Try the demo", es: "Prueba la demo", fr: "Essayer la démo" },
+      href: { it: "https://wegrocery-demo-it.flylabs.ai", en: "https://wegrocery-demo.flylabs.ai", es: "https://wegrocery-demo.flylabs.ai", fr: "https://wegrocery-demo.flylabs.ai" },
     },
-    solution: {
-      it: "Un'unica piattaforma open source (licenza MIT), rifatta da capo: ordini, saldo prepagato, pagamenti con carta via Stripe e cassa nella stessa app, con un nuovo design pensato per il telefono. Ogni gruppo la attiva con il proprio nome, logo, lingua e colori, senza sviluppi dedicati: quando miglioriamo la piattaforma, l'aggiornamento arriva a tutti i gruppi insieme.",
-      en: "A single open-source platform (MIT licence), rebuilt from scratch: orders, a prepaid balance, card payments through Stripe and a treasury in the same app, with a new phone-first design. Any group launches it under its own name, logo, language and colours, with no custom development: when we improve the platform, every group gets the update at once.",
-      es: "Una sola plataforma open source (licencia MIT), rehecha desde cero: pedidos, saldo prepago, pagos con tarjeta a través de Stripe y caja en la misma app, con un nuevo diseño pensado para el móvil. Cualquier grupo la lanza con su propio nombre, logo, idioma y colores, sin desarrollo a medida: cuando mejoramos la plataforma, todos los grupos reciben la actualización a la vez.",
-      fr: "Une seule plateforme open source (licence MIT), reconstruite de zéro : commandes, solde prépayé, paiements par carte via Stripe et trésorerie dans la même application, avec un nouveau design pensé pour le mobile. Chaque groupe la lance sous son propre nom, logo, langue et couleurs, sans développement sur mesure : quand nous améliorons la plateforme, tous les groupes reçoivent la mise à jour en même temps.",
+    code: {
+      label: { it: "Guarda il codice", en: "See the code", es: "Ver el código", fr: "Voir le code" },
+      href: "https://github.com/flylabs-ai/wegrocery",
+    },
+    how: {
+      title: { it: "Come funziona", en: "How it works", es: "Cómo funciona", fr: "Comment ça marche" },
+      steps: [
+        {
+          title: { it: "I soci ordinano", en: "Members order", es: "Los socios hacen su pedido", fr: "Les membres commandent" },
+          body: { it: "Aprono il link, scelgono i prodotti e vedono subito quanto spendono.", en: "They open the link, choose their products and see the total straight away.", es: "Abren el enlace, eligen los productos y ven al momento cuánto gastan.", fr: "Ils ouvrent le lien, choisissent les produits et voient tout de suite le total." },
+        },
+        {
+          title: { it: "Voi mandate un solo riepilogo", en: "You send one summary", es: "Enviáis un solo resumen", fr: "Vous envoyez un seul récapitulatif" },
+          body: { it: "Alla chiusura le quantità sono già sommate, pronte per il produttore.", en: "When the order closes, quantities are already added up and ready for the producer.", es: "Al cerrar el pedido, las cantidades ya están sumadas y listas para el productor.", fr: "À la clôture, les quantités sont déjà additionnées, prêtes pour le producteur." },
+        },
+        {
+          title: { it: "I saldi si aggiornano", en: "Balances update", es: "Los saldos se actualizan", fr: "Les soldes se mettent à jour" },
+          body: { it: "Se il peso vero è diverso lo correggete, e il conto si rifà.", en: "If the actual weight is different, you correct it and the amounts are recalculated.", es: "Si el peso real es distinto, lo corregís y la cuenta se recalcula.", fr: "Si le poids réel est différent, vous le corrigez et le montant est recalculé." },
+        },
+      ],
+    },
+    get: {
+      title: { it: "Come averla", en: "How to get it", es: "Cómo tenerla", fr: "Comment l'obtenir" },
+      self: {
+        title: { it: "Da soli, gratis", en: "On your own, for free", es: "Por vuestra cuenta, gratis", fr: "Par vous-mêmes, gratuitement" },
+        // Il link alla guida sta in mezzo alla frase: before + link + after.
+        before: { it: "Installate WeGrocery con la ", en: "Install WeGrocery with the ", es: "Instaláis WeGrocery con la ", fr: "Vous installez WeGrocery avec le " },
+        guide: { it: "guida", en: "guide", es: "guía", fr: "guide" },
+        after: { it: " (in inglese) e la usate liberamente.", en: " and use it freely.", es: " (en inglés) y la usáis libremente.", fr: " (en anglais) et vous l'utilisez librement." },
+        href: "https://github.com/flylabs-ai/wegrocery/blob/main/docs/self-hosting.md",
+      },
+      options: [
+        {
+          title: { it: "Con noi", en: "With us", es: "Con nosotros", fr: "Avec nous" },
+          body: { it: "Se preferite vi aiutiamo noi, con un'offerta su misura per sostenere il progetto. Nessuna commissione sugli ordini. Aggiorniamo un gruppo alla volta, lontano dai giorni di consegna. Se attivate la carta, restano i costi di Stripe.", en: "If you prefer, we can help, with an offer tailored to you that supports the project. No commission on orders. We update one group at a time, away from delivery days. If you turn on card payments, Stripe's fees still apply.", es: "Si lo preferís, os ayudamos con una oferta a medida para apoyar el proyecto. Sin comisiones sobre los pedidos. Actualizamos un grupo cada vez, lejos de los días de entrega. Si activáis el pago con tarjeta, se aplican los costes de Stripe.", fr: "Si vous préférez, nous vous aidons, avec une offre sur mesure pour soutenir le projet. Aucune commission sur les commandes. Nous mettons à jour un groupe à la fois, loin des jours de livraison. Si vous activez le paiement par carte, les frais de Stripe s'appliquent." },
+        },
+        {
+          title: { it: "Prima la provate", en: "Try it first", es: "Antes, la probáis", fr: "Essayez d'abord" },
+          body: { it: "Prepariamo l'app con il vostro nome e il vostro listino, e la usate gratis per 60 giorni. Vale per gruppi fino a 50 famiglie, senza pagamenti con carta. Attiviamo un gruppo alla volta, quindi può esserci da aspettare. Alla fine decidete voi e non parte nessun pagamento.", en: "We set up the app with your name and your price list, and you use it free for 60 days. This is for groups of up to 50 households, without card payments. We set up one group at a time, so there may be a wait. At the end you decide, and nothing is charged automatically.", es: "Preparamos la aplicación con vuestro nombre y vuestra lista de precios, y la usáis gratis durante 60 días. Es para grupos de hasta 50 familias, sin pagos con tarjeta. Activamos un grupo cada vez, así que puede haber espera. Al final decidís vosotros y no se cobra nada automáticamente.", fr: "Nous préparons l'application avec votre nom et votre liste de prix, et vous l'utilisez gratuitement pendant 60 jours. L'essai s'adresse aux groupes de 50 familles au maximum, sans paiement par carte. Nous activons un groupe à la fois, il peut donc y avoir de l'attente. À la fin, c'est vous qui décidez et rien n'est prélevé automatiquement." },
+        },
+      ],
+    },
+    pricing: {
+      title: { it: "Prezzi", en: "Prices", es: "Precios", fr: "Tarifs" },
+      columns: {
+        price: { it: "Prezzo", en: "Price", es: "Precio", fr: "Prix" },
+        includes: { it: "Cosa comprende", en: "What you get", es: "Qué incluye", fr: "Ce qui est compris" },
+      },
+      rows: [
+        {
+          title: { it: "Fai da te", en: "Do it yourself", es: "Por vuestra cuenta", fr: "Par vous-mêmes" },
+          price: { it: "0 €", en: "€0", es: "0 €", fr: "0 €" },
+          includes: { it: "Codice e guida. Hosting, email e dominio a parte", en: "Code and guide. Hosting, email and domain not included", es: "Código y guía. Alojamiento, correo y dominio aparte", fr: "Code et guide. Hébergement, e-mails et domaine en plus" },
+        },
+        {
+          title: { it: "Prova gratuita", en: "Free trial", es: "Prueba gratuita", fr: "Essai gratuit" },
+          price: { it: "0 € per 60 giorni", en: "€0 for 60 days", es: "0 € durante 60 días", fr: "0 € pendant 60 jours" },
+          includes: { it: "Configurazione compresa, fino a 50 famiglie", en: "Setup included, up to 50 households", es: "Configuración incluida, hasta 50 familias", fr: "Configuration comprise, 50 familles au maximum" },
+        },
+        {
+          title: { it: "Installazione", en: "Installation", es: "Instalación", fr: "Installation" },
+          price: { it: "da 250 € + IVA (305 €)", en: "from €250 + VAT (€305)", es: "desde 250 € + IVA (305 €)", fr: "à partir de 250 € + TVA (305 €)" },
+          includes: { it: "Configurazione, nome, logo e listino", en: "Setup, name, logo and price list", es: "Configuración, nombre, logo y lista de precios", fr: "Configuration, nom, logo et liste de prix" },
+        },
+        {
+          title: { it: "Supporto", en: "Support", es: "Soporte", fr: "Assistance" },
+          price: { it: "da 25 € + IVA al mese (30,50 €)", en: "from €25 + VAT per month (€30.50)", es: "desde 25 € + IVA al mes (30,50 €)", fr: "à partir de 25 € + TVA par mois (30,50 €)" },
+          includes: { it: "Aggiornamenti e assistenza via email", en: "Updates and help by email", es: "Actualizaciones y ayuda por correo", fr: "Mises à jour et aide par e-mail" },
+        },
+      ],
+      note: { it: "Il prezzo dipende da quante famiglie siete e da quanto aiuto volete. Vi scriviamo l'offerta prima di cominciare. Se l'app sta sui nostri account, dopo la prova serve anche il supporto.", en: "The price depends on how many households you are and how much help you want. We send you the offer in writing before we start. If the app runs on our accounts, you also need support after the trial.", es: "El precio depende de cuántas familias sois y de cuánta ayuda queréis. Os enviamos la oferta por escrito antes de empezar. Si la aplicación está en nuestras cuentas, después de la prueba también hace falta el soporte.", fr: "Le prix dépend du nombre de familles et de l'aide que vous souhaitez. Nous vous envoyons l'offre par écrit avant de commencer. Si l'application est sur nos comptes, l'assistance est aussi nécessaire après l'essai." },
     },
     mediaTitle: { it: "WeGrocery in azione", en: "WeGrocery in action", es: "WeGrocery en acción", fr: "WeGrocery en action" },
     screensTitle: { it: "Le schermate", en: "The screens", es: "Las pantallas", fr: "Les écrans" },
@@ -2525,10 +2589,10 @@ export const landing = {
     changelog: {
       label: { it: "Tutte le novità nel changelog →", en: "Every change in the changelog →", es: "Todas las novedades en el changelog →", fr: "Toutes les nouveautés dans le changelog →" },
       href: {
-        it: "https://github.com/federicodecillia/wegrocery/blob/main/CHANGELOG.it.md",
-        en: "https://github.com/federicodecillia/wegrocery/blob/main/CHANGELOG.md",
-        es: "https://github.com/federicodecillia/wegrocery/blob/main/CHANGELOG.md",
-        fr: "https://github.com/federicodecillia/wegrocery/blob/main/CHANGELOG.md",
+        it: "https://github.com/flylabs-ai/wegrocery/blob/main/CHANGELOG.it.md",
+        en: "https://github.com/flylabs-ai/wegrocery/blob/main/CHANGELOG.md",
+        es: "https://github.com/flylabs-ai/wegrocery/blob/main/CHANGELOG.md",
+        fr: "https://github.com/flylabs-ai/wegrocery/blob/main/CHANGELOG.md",
       },
     },
     featureGroups: [
@@ -2639,15 +2703,9 @@ export const landing = {
             fr: "Clôture du cycle en tout ou rien : la base de données refuse un second prélèvement pour le même cycle",
           },
           {
-            it: "Controllo notturno di pagamenti, rimborsi e addebiti, e backup automatici del database",
-            en: "A nightly check of payments, refunds and charges, plus automatic database backups",
-            es: "Una comprobación nocturna de pagos, reembolsos y cargos, además de copias de seguridad automáticas de la base de datos",
-            fr: "Un contrôle nocturne des paiements, remboursements et prélèvements, plus des sauvegardes automatiques de la base de données",
-          },
-          {
-            it: "Nome, logo, colori e lingua (italiano, inglese, spagnolo o francese) del tuo gruppo da una sola configurazione, senza toccare il codice",
+            it: "Nome, logo, colori e lingua (italiano, inglese, spagnolo o francese) del vostro gruppo da una sola configurazione, senza toccare il codice",
             en: "Your group's name, logo, colours and language (Italian, English, Spanish or French) from one setting, with no code changes",
-            es: "Nombre, logo, colores e idioma de tu grupo (italiano, inglés, español o francés) desde un solo ajuste, sin tocar el código",
+            es: "Nombre, logo, colores e idioma de vuestro grupo (italiano, inglés, español o francés) desde un solo ajuste, sin tocar el código",
             fr: "Nom, logo, couleurs et langue de votre groupe (italien, anglais, espagnol ou français) depuis un seul réglage, sans toucher au code",
           },
         ] satisfies Localized[],
@@ -2655,32 +2713,40 @@ export const landing = {
     ],
     techTitle: { it: "Sotto il cofano", en: "Under the hood", es: "Bajo el capó", fr: "Sous le capot" },
     tech: ["Next.js", "React", "TypeScript", "Postgres", "Neon", "Drizzle", "Better Auth", "Stripe", "Resend", "Vercel", "Claude Code"],
-    modesTitle: { it: "Come lo attivi", en: "How to get it", es: "Cómo activarlo", fr: "Comment l'activer" },
-    modeCustom: {
-      title: { it: "Implementazione su misura", en: "Custom implementation", es: "Implementación a medida", fr: "Mise en place sur mesure" },
-      body: {
-        it: "Ti attiviamo il tuo deploy white-label: dominio, marchio e integrazioni con i tuoi fornitori, senza doverlo gestire da solo.",
-        en: "We activate your own white-label deployment: domain, branding and integrations with your suppliers, without you having to run it yourself.",
-        es: "Activamos tu propia instalación white-label: dominio, marca e integraciones con tus proveedores, sin que tengas que gestionarla tú.",
-        fr: "Nous activons votre propre déploiement en marque blanche : domaine, image de marque et intégrations avec vos fournisseurs, sans que vous ayez à le gérer vous-même.",
+    faqTitle: { it: "Domande frequenti", en: "Frequently asked questions", es: "Preguntas frecuentes", fr: "Questions fréquentes" },
+    faq: [
+      {
+        q: { it: "È davvero gratis?", en: "Is it really free?", es: "¿Es gratis de verdad?", fr: "C'est vraiment gratuit ?" },
+        a: { it: "Il codice sì, senza limiti di soci o ordini. Hosting, email e dominio hanno i loro costi. Ci pagate solo se volete il nostro aiuto.", en: "The code is, with no limit on members or orders. Hosting, email and domain have their own costs. You only pay us if you want our help.", es: "El código sí, sin límite de socios ni de pedidos. El alojamiento, el correo y el dominio tienen sus costes. Solo nos pagáis si queréis nuestra ayuda.", fr: "Le code, oui, sans limite de membres ni de commandes. L'hébergement, les e-mails et le domaine ont leurs propres coûts. Vous ne nous payez que si vous voulez notre aide." },
       },
-      cta: { it: "Parliamo del tuo progetto", en: "Let's talk about your project", es: "Hablemos de tu proyecto", fr: "Parlons de votre projet" },
-    } satisfies ProductMode,
-    modeSaas: {
-      title: { it: "Self-service", en: "Self-service", es: "Self-service", fr: "Libre-service" },
-      body: {
-        it: "Il codice è pubblico e gratuito: lo installi e lo gestisci da solo, oppure prima esplori la demo pubblica con dati finti.",
-        en: "The code is public and free: install and run it yourself, or start by exploring the public demo with fake data.",
-        es: "El código es público y gratuito: instálalo y gestiónalo tú mismo, o empieza explorando la demo pública con datos ficticios.",
-        fr: "Le code est public et gratuit : installez-le et gérez-le vous-même, ou commencez par explorer la démo publique avec des données fictives.",
+      {
+        q: { it: "I soci meno pratici ce la fanno?", en: "Can less tech-savvy members manage?", es: "¿Pueden usarla los socios con menos práctica?", fr: "Et les membres moins à l'aise avec le numérique ?" },
+        a: { it: "Entrano con un codice ricevuto via email, senza password. Chi non usa il telefono può farsi inserire l'ordine da un referente.", en: "They sign in with a code sent by email, no password needed. If someone does not use a phone, a coordinator can enter the order for them.", es: "Entran con un código que reciben por correo, sin contraseña. Si alguien no usa el móvil, un responsable puede introducir su pedido.", fr: "Ils se connectent avec un code reçu par e-mail, sans mot de passe. Si quelqu'un n'utilise pas de téléphone, un référent peut saisir sa commande." },
       },
-      cta: { it: "Prova la demo", en: "Try the demo", es: "Prueba la demo", fr: "Essayer la démo" },
-      href: "https://wegrocery-demo.vercel.app",
-      external: true,
-      cta2: { it: "Codice su GitHub →", en: "Code on GitHub →", es: "Código en GitHub →", fr: "Code sur GitHub →" },
-      href2: "https://github.com/federicodecillia/wegrocery",
-      external2: true,
-    } satisfies ProductMode,
+      {
+        q: { it: "Dobbiamo pagare con la carta?", en: "Do we have to pay by card?", es: "¿Hay que pagar con tarjeta?", fr: "Faut-il payer par carte ?" },
+        a: { it: "No. Potete usare un saldo ricaricato con bonifico o contanti.", en: "No. You can use a balance topped up by bank transfer or cash.", es: "No. Podéis usar un saldo recargado por transferencia o en efectivo.", fr: "Non. Vous pouvez utiliser un solde rechargé par virement ou en espèces." },
+      },
+      {
+        q: { it: "Come funzionano i prodotti a peso?", en: "How do products sold by weight work?", es: "¿Cómo funcionan los productos a peso?", fr: "Comment fonctionnent les produits au poids ?" },
+        a: { it: "Il socio ordina la quantità indicativa. Alla consegna inserite i pesi veri, anche da Excel, e gli importi si ricalcolano.", en: "Members order an approximate quantity. On delivery you enter the actual weights, from Excel too, and the amounts are recalculated.", es: "El socio pide una cantidad aproximada. En la entrega introducís los pesos reales, también desde Excel, y los importes se recalculan.", fr: "Le membre commande une quantité approximative. À la livraison, vous saisissez les poids réels, y compris depuis Excel, et les montants sont recalculés." },
+      },
+      {
+        q: { it: "Possiamo partire dai nostri fogli?", en: "Can we start from our spreadsheets?", es: "¿Podemos partir de nuestras hojas de cálculo?", fr: "Pouvons-nous partir de nos tableurs ?" },
+        a: { it: "Sì, listini da Excel o CSV e soci da CSV.", en: "Yes: price lists from Excel or CSV, members from CSV.", es: "Sí: listas de precios desde Excel o CSV y socios desde CSV.", fr: "Oui : listes de prix depuis Excel ou CSV, membres depuis CSV." },
+      },
+      {
+        q: { it: "E se smettete di seguirla?", en: "What if you stop maintaining it?", es: "¿Y si dejáis de mantenerla?", fr: "Et si vous arrêtez de la maintenir ?" },
+        a: { it: "Il codice resta pubblico e potete esportare i dati. Un'altra persona può prendere in mano l'installazione.", en: "The code stays public and you can export your data. Someone else can take over your installation.", es: "El código sigue siendo público y podéis exportar los datos. Otra persona puede hacerse cargo de la instalación.", fr: "Le code reste public et vous pouvez exporter vos données. Une autre personne peut reprendre l'installation." },
+      },
+    ],
+    contact: {
+      title: { it: "Raccontateci come ordinate oggi", en: "Tell us how you order today", es: "Contadnos cómo hacéis los pedidos hoy", fr: "Racontez-nous comment vous commandez aujourd'hui" },
+      // L'indirizzo è un link in mezzo alla frase: before + email + after.
+      before: { it: "Scrivete a ", en: "Write to ", es: "Escribid a ", fr: "Écrivez à " },
+      email: "info@flylabs.ai",
+      after: { it: " quante famiglie siete, ogni quanto ordinate e che strumenti usate.", en: " with how many households you are, how often you order and which tools you use.", es: " cuántas familias sois, cada cuánto pedís y qué herramientas usáis.", fr: " combien de familles vous êtes, à quelle fréquence vous commandez et quels outils vous utilisez." },
+    },
     caseLink: {
       label: {
         it: "Caso reale: un gruppo d'acquisto a Milano →",
