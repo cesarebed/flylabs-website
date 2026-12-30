@@ -2751,8 +2751,6 @@ export const landing = {
       label: { it: "Leggi il caso reale →", en: "Read the real case →", es: "Lee el caso real →", fr: "Lire le cas réel →" },
       href: "/work/wegrocery-group-orders",
     },
-      href: "/work/wegrocery-group-orders",
-    },
     back: { it: "← Tutti i prodotti", en: "← All products", es: "← Todos los productos", fr: "← Tous les produits" },
   },
 
